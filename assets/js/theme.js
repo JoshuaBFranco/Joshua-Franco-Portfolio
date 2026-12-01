@@ -4,7 +4,7 @@
   var root = document.documentElement;
   root.classList.add("js");
   try {
-    var saved = localStorage.getItem("theme");
-    if (saved === "light" || saved === "dark") root.setAttribute("data-theme", saved);
+    // dark (the original palette) is the default; only a saved "light" changes it
+    if (localStorage.getItem("theme") === "light") root.setAttribute("data-theme", "light");
   } catch (e) { /* storage blocked: follow the system setting */ }
 })();

@@ -7,9 +7,8 @@
   <meta name="description" content="Joshua Franco, Texas Tech IT senior (December 2026). Led an AI release-tracking project at Gainwell Technologies and built ApplyKit, a Chrome extension for job seekers.">
   <meta name="author" content="Joshua Franco">
   <link rel="canonical" href="https://joshuafranco.netlify.app/">
-  <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#f3f5f8" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0c1525" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#141414">
 
   <!-- Link previews (LinkedIn, iMessage, Slack) -->
   <meta property="og:type" content="profile">
@@ -33,6 +32,7 @@
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 
   <link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="/assets/img/hero-1920.webp" imagesrcset="/assets/img/hero-960.webp 960w, /assets/img/hero-1920.webp 1920w" imagesizes="100vw">
   <link rel="stylesheet" href="/assets/css/site.css?v=20261201">
   <script src="/assets/js/theme.js?v=20261201"></script>
 
@@ -77,11 +77,11 @@
         Joshua Franco
       </a>
       <nav class="nav" id="site-nav" aria-label="Sections">
-        <a href="#work">Work</a>
+        <a href="#about">About</a>
         <a href="#experience">Experience</a>
+        <a href="#work">Work</a>
         <a href="#education">Education</a>
         <a href="#skills">Skills</a>
-        <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </nav>
       <div class="topbar-actions">
@@ -101,128 +101,123 @@
 
     <!-- ============ HERO ============ -->
     <section class="hero" id="top" aria-labelledby="hero-name">
-      <div class="wrap">
+      <img class="hero-bg" src="/assets/img/hero-1920.webp" srcset="/assets/img/hero-960.webp 960w, /assets/img/hero-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="" fetchpriority="high">
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <p class="hero-hi">Hi, I'm</p>
         <h1 class="hero-name" id="hero-name">Joshua Franco</h1>
+        <p class="hero-typed">
+          <span class="visually-hidden">I'm an IT student, a project manager, a problem solver, and a team builder.</span>
+          <span aria-hidden="true">I'm <span class="typed" data-words="an IT student|a project manager|a problem solver|a team builder">an IT student</span><span class="typed-caret"></span></span>
+        </p>
+        <p class="hero-lede">Texas Tech Information Technology senior, graduating December 2026. I lead IT projects and build working software.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work">See my work</a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        </div>
+        <div class="hero-social">
+          <a href="https://www.linkedin.com/in/joshua-franco4" target="_blank" rel="noopener" aria-label="LinkedIn profile (opens in a new tab)"><svg aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+          <a href="https://github.com/JoshuaBFranco" target="_blank" rel="noopener" aria-label="GitHub profile (opens in a new tab)"><svg aria-hidden="true"><use href="#i-github"/></svg></a>
+          <a href="mailto:j_franco05@outlook.com" aria-label="Email Joshua"><svg aria-hidden="true"><use href="#i-mail"/></svg></a>
+        </div>
+      </div>
+    </section>
 
-        <div class="hero-grid">
-          <div class="hero-intro">
-            <div class="hero-who">
-              <img class="hero-photo" src="/assets/img/joshua-franco-320.webp" width="76" height="76" alt="Joshua Franco in a suit and red tie in front of a Texas Tech building">
-              <p class="hero-role">I lead IT projects and build working software.</p>
-            </div>
-
-            <p class="lede">I'm an Information Technology senior at Texas Tech, minoring in Human Resource Development and graduating in December 2026. This summer I led an AI-assisted release tracking project at Gainwell Technologies. This fall I published ApplyKit, a Chrome extension for job seekers, on the Chrome Web Store.</p>
-
-            <ul class="status-list">
-              <li><span class="dot dot-green" aria-hidden="true"></span>Open to full-time IT and project management roles</li>
-              <li><span class="dot dot-amber" aria-hidden="true"></span>CAPM certification in progress</li>
-              <li><span class="dot" aria-hidden="true"></span>Lubbock, Texas, and open to relocation</li>
-            </ul>
-
-            <div class="cta-row">
-              <a class="btn btn-primary" href="#work">See my work</a>
-              <a class="btn btn-ghost" href="mailto:j_franco05@outlook.com">
-                <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email me
-              </a>
-              <div class="social">
-                <a class="icon-btn" href="https://www.linkedin.com/in/joshua-franco4" target="_blank" rel="noopener" aria-label="LinkedIn profile (opens in a new tab)"><svg aria-hidden="true"><use href="#i-linkedin"/></svg></a>
-                <a class="icon-btn" href="https://github.com/JoshuaBFranco" target="_blank" rel="noopener" aria-label="GitHub profile (opens in a new tab)"><svg aria-hidden="true"><use href="#i-github"/></svg></a>
-              </div>
-            </div>
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap about">
+        <aside class="profile" aria-label="Profile summary">
+          <div class="profile-photo">
+            <img src="/assets/img/joshua-franco-640.webp" width="640" height="640" alt="Joshua Franco in a suit and red tie in front of a Texas Tech building">
+            <span class="live-dot" aria-hidden="true"></span>
           </div>
+          <div>
+            <p class="profile-name">Joshua Franco</p>
+            <p class="profile-role">IT Project Management</p>
+          </div>
+          <dl class="stats">
+            <div><dt>Graduating</dt><dd>Dec '26</dd></div>
+            <div><dt>Live apps</dt><dd>2</dd></div>
+            <div><dt>Languages</dt><dd>2</dd></div>
+          </dl>
+          <ul class="status-list">
+            <li><span class="dot dot-green" aria-hidden="true"></span>Open to full-time IT and project management roles</li>
+            <li><span class="dot dot-amber" aria-hidden="true"></span>CAPM certification in progress</li>
+            <li><span class="dot" aria-hidden="true"></span>Lubbock, Texas, and open to relocation</li>
+          </ul>
+          <div class="cta-row">
+            <a class="btn btn-primary btn-small" href="mailto:j_franco05@outlook.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email me</a>
+            <a class="btn btn-ghost btn-small" href="https://www.linkedin.com/in/joshua-franco4" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+          </div>
+        </aside>
 
-          <figure class="schedule" aria-labelledby="schedule-title">
-            <div class="schedule-head">
-              <div>
-                <h2 class="schedule-title" id="schedule-title">2026 on one schedule</h2>
-                <p class="schedule-hint">Select a bar to open that project.</p>
-              </div>
-              <ul class="legend">
-                <li><span class="key key-work" aria-hidden="true"></span>Work</li>
-                <li><span class="key key-personal" aria-hidden="true"></span>Personal build</li>
-                <li><span class="key key-course" aria-hidden="true"></span>Course</li>
-                <li><span class="key key-milestone" aria-hidden="true"></span>Milestone</li>
+        <div>
+          <h2 class="about-statement" id="about-title">Technology works best when people do.</h2>
+          <div class="about-copy">
+            <p>I'm an <strong>Information Technology</strong> major with a minor in <strong>Human Resource Development</strong> at Texas Tech's Rawls College of Business, graduating in December 2026. That pairing is what I'm focused on. Most technology projects fail on the people side: unclear requirements, stakeholders who weren't aligned, or no one asking the people doing the work what they needed.</p>
+            <p>This past summer I was an <strong>IT Project Management Intern at Gainwell Technologies</strong>. I built SharePoint and Power Automate workflows for the PMO and led an AI-assisted release intelligence platform with a team of developers and business analysts. This fall I published <strong>ApplyKit</strong>, a Chrome extension for job seekers, on the Chrome Web Store. On campus, I work as an HSI / TRIO SSS Student Assistant and serve as Secretary of the Men's Soccer Club.</p>
+            <p>I grew up in Houston, raised by a single mother, and I'm the first in my family to go to college. That background shapes how I lead. I ask questions early, I make sure quieter voices get heard, and I care about people in my shoes.</p>
+            <p>Long term, I want to lead technology work in a senior role and mentor first-generation students on the way up.</p>
+          </div>
+          <ul class="about-facts">
+            <li><span>Degree</span><b>B.B.A. Information Technology</b></li>
+            <li><span>Graduating</span><b>December 2026</b></li>
+            <li><span>Based in</span><b>Lubbock, Texas</b></li>
+            <li><span>From</span><b>Houston, Texas</b></li>
+            <li><span>Languages</span><b>English and Spanish</b></li>
+            <li><span>Outside class</span><b>Soccer and DIY projects</b></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="wrap split">
+        <div class="section-head">
+          <h2 class="section-title" id="experience-title">Experience</h2>
+          <p class="section-sub">An internship in healthcare IT, campus work with first-generation students, and a club I help run.</p>
+        </div>
+
+        <div class="roles">
+          <article class="role" id="role-gainwell">
+            <p class="role-when">May to Aug 2026</p>
+            <div>
+              <h3 class="role-title">IT Project Management Intern</h3>
+              <p class="role-org">Gainwell Technologies, Irving, Texas</p>
+              <ul>
+                <li>Led the developers and business analysts who built an AI-assisted release intelligence platform on GitHub and Azure DevOps data. We cut manual release-tracking effort by an estimated 80%.</li>
+                <li>Designed and deployed a PMO intake platform in SharePoint, Microsoft Lists, and Power Automate, and wrote its user guides and training materials.</li>
+                <li>Evaluated more than ten AI and developer-productivity tools and presented recommendations to project leadership.</li>
+                <li>Mapped processes and workflows in Visio and Lucidchart for project planning and user acceptance testing.</li>
+              </ul>
+              <p class="role-link"><a href="#release-intelligence" data-case="release-intelligence">Read the release intelligence case study</a></p>
+            </div>
+          </article>
+
+          <article class="role" id="role-ttu">
+            <p class="role-when">May 2025 to now</p>
+            <div>
+              <h3 class="role-title">HSI / TRIO SSS Student Assistant</h3>
+              <p class="role-org">Texas Tech University, Lubbock</p>
+              <ul>
+                <li>Plan and run campus and community events for Hispanic-Serving Institution initiatives, including programs with more than 200 attendees.</li>
+                <li>Plan graduate-school visit trips for TRIO SSS students, from itineraries and lodging to the budget.</li>
+                <li>Built digital tracking for event sign-ins and reporting.</li>
               </ul>
             </div>
+          </article>
 
-            <div class="gantt" data-year="2026">
-              <div class="gantt-months" aria-hidden="true">
-                <span><span class="m-long">Jan</span><span class="m-short">J</span></span>
-                <span><span class="m-long">Feb</span><span class="m-short">F</span></span>
-                <span><span class="m-long">Mar</span><span class="m-short">M</span></span>
-                <span><span class="m-long">Apr</span><span class="m-short">A</span></span>
-                <span><span class="m-long">May</span><span class="m-short">M</span></span>
-                <span><span class="m-long">Jun</span><span class="m-short">J</span></span>
-                <span><span class="m-long">Jul</span><span class="m-short">J</span></span>
-                <span><span class="m-long">Aug</span><span class="m-short">A</span></span>
-                <span><span class="m-long">Sep</span><span class="m-short">S</span></span>
-                <span><span class="m-long">Oct</span><span class="m-short">O</span></span>
-                <span><span class="m-long">Nov</span><span class="m-short">N</span></span>
-                <span><span class="m-long">Dec</span><span class="m-short">D</span></span>
-              </div>
-
-              <ol class="gantt-rows">
-                <li class="gantt-row">
-                  <span class="gantt-label">HSI / TRIO SSS assistant</span>
-                  <span class="gantt-track">
-                    <a class="bar bar-cut bar-cont" style="--s:0;--e:12;--i:0" href="#role-ttu" data-tip="Since May 2025, ongoing" aria-label="HSI and TRIO SSS Student Assistant at Texas Tech, since May 2025 and ongoing"></a>
-                  </span>
-                </li>
-                <li class="gantt-row">
-                  <span class="gantt-label">Secret Menu</span>
-                  <span class="gantt-track">
-                    <a class="bar bar-personal bar-cut" style="--s:0;--e:10.9;--i:1" href="#project-secret-menu" data-tip="Since 2025, live site" aria-label="Secret Menu, personal build since 2025, live"></a>
-                    <span class="flag" style="--at:10.85" aria-hidden="true"></span>
-                  </span>
-                </li>
-                <li class="gantt-row">
-                  <span class="gantt-label">Gainwell internship</span>
-                  <span class="gantt-track">
-                    <a class="bar" style="--s:4;--e:8;--i:2" href="#release-intelligence" data-case="release-intelligence" data-tip="May to Aug 2026" aria-label="Gainwell Technologies internship, May to August 2026: open the release intelligence case study"></a>
-                  </span>
-                </li>
-                <li class="gantt-row">
-                  <span class="gantt-label">Assignment Tracker</span>
-                  <span class="gantt-track">
-                    <a class="bar bar-personal" style="--s:5;--e:7.3;--i:3" href="#tracker" data-case="tracker" data-tip="Summer 2026, three online courses" aria-label="Assignment Tracker, summer 2026: open the project"></a>
-                  </span>
-                </li>
-                <li class="gantt-row">
-                  <span class="gantt-label">ISQS 4350 project plan</span>
-                  <span class="gantt-track">
-                    <a class="bar bar-course tip-end" style="--s:7.75;--e:11.4;--i:4" href="#cyber-readiness" data-case="cyber-readiness" data-tip="Fall 2026, team of 3" aria-label="ISQS 4350 cybersecurity readiness project plan, fall 2026: open the project"></a>
-                  </span>
-                </li>
-                <li class="gantt-row">
-                  <span class="gantt-label">ISQS 4351 web labs</span>
-                  <span class="gantt-track">
-                    <a class="bar bar-course tip-end" style="--s:7.75;--e:11.4;--i:5" href="#web-labs" data-case="web-labs" data-tip="Fall 2026" aria-label="ISQS 4351 web development labs, fall 2026: open the project"></a>
-                  </span>
-                </li>
-                <li class="gantt-row">
-                  <span class="gantt-label">ISQS 3358 BI dashboard</span>
-                  <span class="gantt-track">
-                    <a class="bar bar-course tip-end" style="--s:9.4;--e:10.6;--i:6" href="#bi-fraud" data-case="bi-fraud" data-tip="Oct to Nov 2026, team of 5" aria-label="ISQS 3358 bots and online fraud dashboard, October to November 2026: open the project"></a>
-                  </span>
-                </li>
-                <li class="gantt-row">
-                  <span class="gantt-label">ApplyKit</span>
-                  <span class="gantt-track">
-                    <a class="bar bar-personal bar-cont tip-end" style="--s:9;--e:12;--i:7" href="#applykit" data-case="applykit" data-tip="Since Oct 2026, live in Nov" aria-label="ApplyKit, personal build since October 2026, live on the Chrome Web Store since November: open the case study"></a>
-                    <span class="flag" style="--at:10.5" aria-hidden="true"></span>
-                  </span>
-                </li>
-                <li class="gantt-row">
-                  <span class="gantt-label">Graduation</span>
-                  <span class="gantt-track">
-                    <a class="milestone" style="--at:11.4" href="#education" data-tip="Dec 2026" aria-label="Graduation, December 2026"></a>
-                  </span>
-                </li>
-              </ol>
-
-              <div class="today" aria-hidden="true"><span>Today</span></div>
+          <article class="role" id="role-soccer">
+            <p class="role-when">Now</p>
+            <div>
+              <h3 class="role-title">Secretary, Men's Soccer Club</h3>
+              <p class="role-org">Texas Tech University</p>
+              <ul>
+                <li>Manage club communications, rosters, and scheduling, working between officers, members, and university recreation staff.</li>
+              </ul>
             </div>
-          </figure>
+          </article>
         </div>
       </div>
     </section>
@@ -232,8 +227,101 @@
       <div class="wrap">
         <div class="section-head">
           <h2 class="section-title" id="work-title">Selected work</h2>
-          <p class="section-sub">Start with these two. The register below lists everything else from this year.</p>
+          <p class="section-sub">My 2026 on one schedule, then the projects. Select any bar or row to open that project.</p>
         </div>
+
+        <figure class="schedule" aria-labelledby="schedule-title">
+          <div class="schedule-head">
+            <div>
+              <h3 class="schedule-title" id="schedule-title">2026 on one schedule</h3>
+              <p class="schedule-hint">Select a bar to open that project.</p>
+            </div>
+            <ul class="legend">
+              <li><span class="key key-work" aria-hidden="true"></span>Work</li>
+              <li><span class="key key-personal" aria-hidden="true"></span>Personal build</li>
+              <li><span class="key key-course" aria-hidden="true"></span>Course</li>
+              <li><span class="key key-milestone" aria-hidden="true"></span>Milestone</li>
+            </ul>
+          </div>
+
+          <div class="gantt" data-year="2026">
+            <div class="gantt-months" aria-hidden="true">
+              <span><span class="m-long">Jan</span><span class="m-short">J</span></span>
+              <span><span class="m-long">Feb</span><span class="m-short">F</span></span>
+              <span><span class="m-long">Mar</span><span class="m-short">M</span></span>
+              <span><span class="m-long">Apr</span><span class="m-short">A</span></span>
+              <span><span class="m-long">May</span><span class="m-short">M</span></span>
+              <span><span class="m-long">Jun</span><span class="m-short">J</span></span>
+              <span><span class="m-long">Jul</span><span class="m-short">J</span></span>
+              <span><span class="m-long">Aug</span><span class="m-short">A</span></span>
+              <span><span class="m-long">Sep</span><span class="m-short">S</span></span>
+              <span><span class="m-long">Oct</span><span class="m-short">O</span></span>
+              <span><span class="m-long">Nov</span><span class="m-short">N</span></span>
+              <span><span class="m-long">Dec</span><span class="m-short">D</span></span>
+            </div>
+
+            <ol class="gantt-rows">
+              <li class="gantt-row">
+                <span class="gantt-label">HSI / TRIO SSS assistant</span>
+                <span class="gantt-track">
+                  <a class="bar bar-cut bar-cont" style="--s:0;--e:12;--i:0" href="#role-ttu" data-tip="Since May 2025, ongoing" aria-label="HSI and TRIO SSS Student Assistant at Texas Tech, since May 2025 and ongoing"></a>
+                </span>
+              </li>
+              <li class="gantt-row">
+                <span class="gantt-label">Secret Menu</span>
+                <span class="gantt-track">
+                  <a class="bar bar-personal bar-cut" style="--s:0;--e:10.9;--i:1" href="#project-secret-menu" data-tip="Since 2025, live site" aria-label="Secret Menu, personal build since 2025, live"></a>
+                  <span class="flag" style="--at:10.85" aria-hidden="true"></span>
+                </span>
+              </li>
+              <li class="gantt-row">
+                <span class="gantt-label">Gainwell internship</span>
+                <span class="gantt-track">
+                  <a class="bar" style="--s:4;--e:8;--i:2" href="#release-intelligence" data-case="release-intelligence" data-tip="May to Aug 2026" aria-label="Gainwell Technologies internship, May to August 2026: open the release intelligence case study"></a>
+                </span>
+              </li>
+              <li class="gantt-row">
+                <span class="gantt-label">Assignment Tracker</span>
+                <span class="gantt-track">
+                  <a class="bar bar-personal" style="--s:5;--e:7.3;--i:3" href="#tracker" data-case="tracker" data-tip="Summer 2026, three online courses" aria-label="Assignment Tracker, summer 2026: open the project"></a>
+                </span>
+              </li>
+              <li class="gantt-row">
+                <span class="gantt-label">ISQS 4350 project plan</span>
+                <span class="gantt-track">
+                  <a class="bar bar-course tip-end" style="--s:7.75;--e:11.4;--i:4" href="#cyber-readiness" data-case="cyber-readiness" data-tip="Fall 2026, team of 3" aria-label="ISQS 4350 cybersecurity readiness project plan, fall 2026: open the project"></a>
+                </span>
+              </li>
+              <li class="gantt-row">
+                <span class="gantt-label">ISQS 4351 web labs</span>
+                <span class="gantt-track">
+                  <a class="bar bar-course tip-end" style="--s:7.75;--e:11.4;--i:5" href="#web-labs" data-case="web-labs" data-tip="Fall 2026" aria-label="ISQS 4351 web development labs, fall 2026: open the project"></a>
+                </span>
+              </li>
+              <li class="gantt-row">
+                <span class="gantt-label">ISQS 3358 BI dashboard</span>
+                <span class="gantt-track">
+                  <a class="bar bar-course tip-end" style="--s:9.4;--e:10.6;--i:6" href="#bi-fraud" data-case="bi-fraud" data-tip="Oct to Nov 2026, team of 5" aria-label="ISQS 3358 bots and online fraud dashboard, October to November 2026: open the project"></a>
+                </span>
+              </li>
+              <li class="gantt-row">
+                <span class="gantt-label">ApplyKit</span>
+                <span class="gantt-track">
+                  <a class="bar bar-personal bar-cont tip-end" style="--s:9;--e:12;--i:7" href="#applykit" data-case="applykit" data-tip="Since Oct 2026, live in Nov" aria-label="ApplyKit, personal build since October 2026, live on the Chrome Web Store since November: open the case study"></a>
+                  <span class="flag" style="--at:10.5" aria-hidden="true"></span>
+                </span>
+              </li>
+              <li class="gantt-row">
+                <span class="gantt-label">Graduation</span>
+                <span class="gantt-track">
+                  <a class="milestone" style="--at:11.4" href="#education" data-tip="Dec 2026" aria-label="Graduation, December 2026"></a>
+                </span>
+              </li>
+            </ol>
+
+            <div class="today" aria-hidden="true"><span>Today</span></div>
+          </div>
+        </figure>
 
         <article class="feature" aria-labelledby="f-applykit">
           <a class="feature-media" href="#applykit" data-case="applykit" tabindex="-1" aria-hidden="true">
@@ -279,7 +367,7 @@
         <div class="register-head">
           <div>
             <h3 class="register-title" id="register-title">Project register</h3>
-            <p class="section-sub" id="register-count" aria-live="polite">Showing 7 projects</p>
+            <p class="section-sub" id="register-count" aria-live="polite">Showing 6 projects</p>
           </div>
           <div class="filters" role="group" aria-label="Filter projects">
             <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
@@ -341,18 +429,6 @@
               <span class="reg-go" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
             </a>
           </li>
-          <li data-tags="pm" id="project-costa-rica">
-            <a class="reg-row" href="#costa-rica" data-case="costa-rica">
-              <span class="reg-main">
-                <span class="reg-title">TTU Costa Rica Summer Field School</span>
-                <span class="reg-sub">A study abroad program design and the social campaign to fill it.</span>
-              </span>
-              <span class="reg-cell"><span class="cell-label">Where: </span>MKT 3350, team of 4</span>
-              <span class="reg-cell"><span class="cell-label">Role: </span>Program design and campaign</span>
-              <span class="reg-year">2026</span>
-              <span class="reg-go" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
-            </a>
-          </li>
           <li data-tags="software" id="project-secret-menu">
             <a class="reg-row" href="https://secretmenu.exposed/" target="_blank" rel="noopener">
               <span class="reg-main">
@@ -380,57 +456,6 @@
           </li>
         </ul>
         <p class="register-empty" id="register-empty" hidden>No projects match this filter.</p>
-      </div>
-    </section>
-
-    <!-- ============ EXPERIENCE ============ -->
-    <section class="section" id="experience" aria-labelledby="experience-title">
-      <div class="wrap split">
-        <div class="section-head">
-          <h2 class="section-title" id="experience-title">Experience</h2>
-          <p class="section-sub">An internship in healthcare IT, campus work with first-generation students, and a club I help run.</p>
-        </div>
-
-        <div class="roles">
-          <article class="role" id="role-gainwell">
-            <p class="role-when">May to Aug 2026</p>
-            <div>
-              <h3 class="role-title">IT Project Management Intern</h3>
-              <p class="role-org">Gainwell Technologies, Irving, Texas</p>
-              <ul>
-                <li>Led the developers and business analysts who built an AI-assisted release intelligence platform on GitHub and Azure DevOps data. We cut manual release-tracking effort by an estimated 80%.</li>
-                <li>Designed and deployed a PMO intake platform in SharePoint, Microsoft Lists, and Power Automate, and wrote its user guides and training materials.</li>
-                <li>Evaluated more than ten AI and developer-productivity tools and presented recommendations to project leadership.</li>
-                <li>Mapped processes and workflows in Visio and Lucidchart for project planning and user acceptance testing.</li>
-              </ul>
-              <p class="role-link"><a href="#release-intelligence" data-case="release-intelligence">Read the release intelligence case study</a></p>
-            </div>
-          </article>
-
-          <article class="role" id="role-ttu">
-            <p class="role-when">May 2025 to now</p>
-            <div>
-              <h3 class="role-title">HSI / TRIO SSS Student Assistant</h3>
-              <p class="role-org">Texas Tech University, Lubbock</p>
-              <ul>
-                <li>Plan and run campus and community events for Hispanic-Serving Institution initiatives, including programs with more than 200 attendees.</li>
-                <li>Plan graduate-school visit trips for TRIO SSS students, from itineraries and lodging to the budget.</li>
-                <li>Built digital tracking for event sign-ins and reporting.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="role" id="role-soccer">
-            <p class="role-when">Now</p>
-            <div>
-              <h3 class="role-title">Secretary, Men's Soccer Club</h3>
-              <p class="role-org">Texas Tech University</p>
-              <ul>
-                <li>Manage club communications, rosters, and scheduling, working between officers, members, and university recreation staff.</li>
-              </ul>
-            </div>
-          </article>
-        </div>
       </div>
     </section>
 
@@ -557,27 +582,6 @@
               <li>English and Spanish</li>
             </ul>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ ABOUT ============ -->
-    <section class="section" id="about" aria-labelledby="about-title">
-      <div class="wrap about">
-        <img class="about-photo" src="/assets/img/joshua-franco-640.webp" width="640" height="640" loading="lazy" alt="Portrait of Joshua Franco">
-        <div>
-          <h2 class="about-statement" id="about-title">Technology works best when people do.</h2>
-          <div class="about-copy">
-            <p>I'm an Information Technology major with a minor in Human Resource Development at Texas Tech's Rawls College of Business. That pairing is what I'm focused on. Most technology projects fail on the people side: unclear requirements, stakeholders who weren't aligned, or no one asking the people doing the work what they needed.</p>
-            <p>I grew up in Houston, raised by a single mother, and I'm the first in my family to go to college. That background shapes how I lead. I ask questions early, I make sure quieter voices get heard, and I care about people in my shoes.</p>
-            <p>Long term, I want to lead technology work in a senior role and mentor first-generation students on the way up.</p>
-          </div>
-          <ul class="about-facts">
-            <li><span>Based in</span><b>Lubbock, Texas</b></li>
-            <li><span>From</span><b>Houston, Texas</b></li>
-            <li><span>Languages</span><b>English and Spanish</b></li>
-            <li><span>Outside class</span><b>Soccer and DIY projects</b></li>
-          </ul>
         </div>
       </div>
     </section>
@@ -913,38 +917,6 @@
     </div>
   </dialog>
 
-  <dialog class="case" id="costa-rica" aria-labelledby="costa-title">
-    <div class="case-bar">
-      <p class="case-context">MKT 3350 Marketing for a Global Marketplace, fall 2026</p>
-      <a class="icon-btn case-close" href="#work" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></a>
-    </div>
-    <div class="case-body">
-      <h2 class="case-title" id="costa-title">TTU Costa Rica Summer Field School</h2>
-      <p class="case-role"><strong>My role:</strong> On a team of four, I wrote the program design and the marketing campaign.</p>
-      <figure class="case-figure">
-        <img src="/assets/img/work/costa-rica.webp" width="1600" height="1000" loading="lazy" alt="Title card for the TTU Costa Rica Summer Field School proposal, with a phone outline showing the @ttucostarica profile concept.">
-        <figcaption>Program and campaign concept.</figcaption>
-      </figure>
-
-      <h3>The project</h3>
-      <p>A proposed summer study abroad program at Texas Tech's Costa Rica campus, plus the campaign to fill it.</p>
-
-      <h3>What I did</h3>
-      <ul>
-        <li>Designed an eight-course program around real TTU courses and faculty, with an itinerary, pricing, scholarships, and safety planning.</li>
-        <li>Researched competing programs, including CIEE Monteverde, Texas A&amp;M's Soltis Center, and the School for Field Studies.</li>
-        <li>Built the campaign: an Instagram profile for @ttucostarica with posts and Stories, and a Facebook plan aimed at parents.</li>
-      </ul>
-
-      <h3>Skills and tools</h3>
-      <ul class="tags">
-        <li>Market research</li>
-        <li>Program planning</li>
-        <li>Social media campaign</li>
-        <li>Figma</li>
-      </ul>
-    </div>
-  </dialog>
 
   <dialog class="case" id="tracker" aria-labelledby="tracker-title">
     <div class="case-bar">

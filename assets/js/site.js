@@ -6,14 +6,11 @@
   var $ = function (sel, ctx) { return (ctx || document).querySelector(sel); };
   var $$ = function (sel, ctx) { return Array.prototype.slice.call((ctx || document).querySelectorAll(sel)); };
 
-  /* ---------- theme toggle ---------- */
+  /* ---------- theme toggle (dark is the default, like the original site) ---------- */
   var themeBtn = $("#theme-toggle");
-  var media = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
 
   function currentTheme() {
-    var set = root.getAttribute("data-theme");
-    if (set === "light" || set === "dark") return set;
-    return media && media.matches ? "dark" : "light";
+    return root.getAttribute("data-theme") === "light" ? "light" : "dark";
   }
   function syncThemeButton() {
     if (!themeBtn) return;
@@ -25,11 +22,11 @@
   if (themeBtn) {
     themeBtn.addEventListener("click", function () {
       var next = currentTheme() === "dark" ? "light" : "dark";
-      root.setAttribute("data-theme", next);
+      if (next === "light") root.setAttribute("data-theme", "light");
+      else root.removeAttribute("data-theme");
       try { localStorage.setItem("theme", next); } catch (e) { /* not saved, still applied */ }
       syncThemeButton();
     });
-    if (media && media.addEventListener) media.addEventListener("change", syncThemeButton);
     syncThemeButton();
   }
 
@@ -189,6 +186,28 @@
       }
     });
   });
+
+  /* ---------- hero: typed roles ---------- */
+  var typedEl = $(".typed");
+  var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (typedEl && !reduceMotion) {
+    var words = (typedEl.getAttribute("data-words") || "").split("|").filter(Boolean);
+    var w = 0, n = words[0] ? words[0].length : 0, deleting = true;
+    var tick = function () {
+      var word = words[w];
+      if (deleting) {
+        n -= 1;
+        typedEl.textContent = word.slice(0, Math.max(n, 0));
+        if (n <= 0) { deleting = false; w = (w + 1) % words.length; return setTimeout(tick, 350); }
+        return setTimeout(tick, 45);
+      }
+      n += 1;
+      typedEl.textContent = words[w].slice(0, n);
+      if (n >= words[w].length) { deleting = true; return setTimeout(tick, 2000); }
+      return setTimeout(tick, 95);
+    };
+    if (words.length > 1) setTimeout(tick, 2200);
+  }
 
   /* ---------- footer year ---------- */
   var yearEl = $("#year");
