@@ -1,4 +1,4 @@
-# Netlify configuration — static site, no build step required.
+# Netlify configuration: static site, no build step.
 
 [build]
   publish = "."
@@ -9,8 +9,13 @@
     X-Frame-Options = "SAMEORIGIN"
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    Content-Security-Policy = "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self'; form-action 'self'; frame-ancestors 'self'; base-uri 'self'; object-src 'none'"
 
+# Fonts never change, so browsers can keep them for a year.
+# Everything else uses Netlify's default caching, so new images and
+# styles show up right after a deploy.
 [[headers]]
-  for = "/assets/*"
+  for = "/assets/fonts/*"
   [headers.values]
-    Cache-Control = "public, max-age=31536000"
+    Cache-Control = "public, max-age=31536000, immutable"

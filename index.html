@@ -1,1222 +1,979 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Joshua Franco | IT Project Management Portfolio</title>
-  <meta name="description" content="Portfolio of Joshua Franco, an Information Technology major and Human Resource Development minor at Texas Tech University. Project management intern experience in healthcare IT, process automation, and web development. Graduating December 2026.">
-  <meta name="keywords" content="Joshua Franco, IT project management, Information Technology, Texas Tech University, Rawls College of Business, Human Resource Development, healthcare IT, process automation, Power Automate, SharePoint, business analyst, first-generation student, bilingual, Lubbock Texas">
+  <meta name="description" content="Joshua Franco, Texas Tech IT senior (December 2026). Led an AI release-tracking project at Gainwell Technologies and built ApplyKit, a Chrome extension for job seekers.">
   <meta name="author" content="Joshua Franco">
+  <link rel="canonical" href="https://joshuafranco.netlify.app/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f3f5f8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0c1525" media="(prefers-color-scheme: dark)">
 
-  <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <!-- Link previews (LinkedIn, iMessage, Slack) -->
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Joshua Franco">
+  <meta property="og:url" content="https://joshuafranco.netlify.app/">
+  <meta property="og:title" content="Joshua Franco | IT Project Management">
+  <meta property="og:description" content="Texas Tech IT senior (December 2026). Led an AI release-tracking project at Gainwell Technologies and built ApplyKit, a Chrome extension for job seekers.">
+  <meta property="og:image" content="https://joshuafranco.netlify.app/assets/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Joshua Franco, IT project management portfolio">
+  <meta property="profile:first_name" content="Joshua">
+  <meta property="profile:last_name" content="Franco">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Joshua Franco | IT Project Management">
+  <meta name="twitter:description" content="Texas Tech IT senior (December 2026). Led an AI release-tracking project at Gainwell Technologies and built ApplyKit, a Chrome extension for job seekers.">
+  <meta name="twitter:image" content="https://joshuafranco.netlify.app/assets/img/og.jpg">
 
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261201">
+  <script src="/assets/js/theme.js?v=20261201"></script>
 
-  <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: Craftivo
-  * Template URL: https://bootstrapmade.com/craftivo-bootstrap-portfolio-template/
-  * Updated: Oct 04 2025 with Bootstrap v5.3.8
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
-  <!-- Project modal styling -->
-  <style>
-    .project-modal .modal-content {
-      background-color: var(--surface-color, #1a1a1a);
-      color: var(--default-color, #e9e9e9);
-      border: 1px solid color-mix(in srgb, var(--default-color, #e9e9e9), transparent 88%);
-      border-radius: 14px;
-    }
-    .project-modal .modal-header,
-    .project-modal .modal-footer {
-      border-color: color-mix(in srgb, var(--default-color, #e9e9e9), transparent 90%);
-      padding: 22px 26px;
-    }
-    .project-modal .modal-body { padding: 8px 26px 22px; }
-    .project-modal .modal-title {
-      color: var(--heading-color, #fff);
-      font-size: 26px;
-      font-weight: 700;
-      margin: 4px 0 0;
-    }
-    .project-modal .project-category {
-      color: var(--accent-color, #ff4d4f);
-      font-size: 13px;
-      font-weight: 600;
-      letter-spacing: .6px;
-      text-transform: uppercase;
-    }
-    .project-modal .btn-close {
-      filter: invert(1) grayscale(100%) brightness(200%);
-      opacity: .6;
-    }
-    .project-modal .btn-close:hover { opacity: 1; }
-    .project-modal .modal-thumb {
-      border-radius: 10px;
-      margin-bottom: 22px;
-      width: 100%;
-    }
-    .project-modal h4 {
-      font-size: 15px;
-      font-weight: 700;
-      letter-spacing: .8px;
-      text-transform: uppercase;
-      color: var(--accent-color, #ff4d4f);
-      margin: 26px 0 12px;
-    }
-    .project-modal .modal-role { margin-bottom: 14px; }
-    .project-modal .modal-overview { margin-bottom: 4px; }
-    .project-modal .modal-points { padding-left: 20px; margin-bottom: 0; }
-    .project-modal .modal-points li { margin-bottom: 10px; line-height: 1.65; }
-    .project-modal .modal-tags { display: flex; flex-wrap: wrap; gap: 8px; }
-    .project-modal .modal-outcome { margin-bottom: 0; }
-    .project-modal .modal-footer { gap: 10px; }
-    .project-modal .btn-primary,
-    .project-modal .btn-secondary {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 10px 22px;
-      border-radius: 50px;
-      font-size: 15px;
-      font-weight: 600;
-      text-decoration: none;
-      border: none;
-      transition: .3s;
-    }
-    .project-modal .btn-primary { background: var(--accent-color, #ff4d4f); color: #fff; }
-    .project-modal .btn-primary:hover { background: color-mix(in srgb, var(--accent-color, #ff4d4f), #000 18%); }
-    .project-modal .btn-secondary {
-      background: transparent;
-      color: var(--default-color, #e9e9e9);
-      border: 1px solid color-mix(in srgb, var(--default-color, #e9e9e9), transparent 75%);
-    }
-    .project-modal .btn-secondary:hover {
-      border-color: var(--accent-color, #ff4d4f);
-      color: var(--accent-color, #ff4d4f);
-    }
-    @media (max-width: 575px) {
-      .project-modal .modal-title { font-size: 21px; }
-      .project-modal .modal-header,
-      .project-modal .modal-footer { padding: 18px; }
-      .project-modal .modal-body { padding: 6px 18px 18px; }
-    }
-  </style>
-
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Joshua Franco",
+    "url": "https://joshuafranco.netlify.app/",
+    "image": "https://joshuafranco.netlify.app/assets/img/joshua-franco-640.webp",
+    "email": "mailto:j_franco05@outlook.com",
+    "description": "Information Technology senior at Texas Tech University, graduating December 2026, focused on IT project management.",
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "Texas Tech University" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Lubbock", "addressRegion": "TX", "addressCountry": "US" },
+    "knowsLanguage": ["English", "Spanish"],
+    "knowsAbout": ["IT project management", "Business analysis", "SharePoint", "Power Automate", "JavaScript", "Python", "Chrome extensions", "Business intelligence"],
+    "sameAs": ["https://www.linkedin.com/in/joshua-franco4", "https://github.com/JoshuaBFranco"]
+  }
+  </script>
 </head>
 
-<body class="index-page">
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.6 6.6 8.4 6.4 8.4-6.4"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9.5 9.5"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.3 14.6A8.4 8.4 0 1 1 9.4 3.7a6.8 6.8 0 0 0 10.9 10.9Z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57l-.02-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.81 5.63-5.48 5.92.43.37.82 1.1.82 2.22l-.01 3.29c0 .31.21.69.82.57A12 12 0 0 0 12 .3"/></symbol>
+  </svg>
 
-  <header id="header" class="header d-flex align-items-center fixed-top">
-    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+  <a class="skip" href="#main">Skip to content</a>
 
-      <a href="index.html" class="logo d-flex align-items-center me-auto">
-        <!-- Uncomment the line below if you also wish to use an image logo -->
-        <!-- <img src="assets/img/logo.webp" alt=""> -->
-        <h1 class="sitename">Joshua Franco</h1>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top" aria-label="Joshua Franco, back to top">
+        <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true"><rect class="bm-bg" width="28" height="28" rx="7"/><rect class="bm-bar" x="5.5" y="7" width="10" height="3.2" rx="1.6"/><rect class="bm-bar" x="9" y="12.4" width="13.5" height="3.2" rx="1.6"/><rect class="bm-bar" x="5.5" y="17.8" width="8" height="3.2" rx="1.6"/><rect class="bm-dia" x="18.2" y="17.6" width="3.6" height="3.6" rx=".6" transform="rotate(45 20 19.4)"/></svg>
+        Joshua Franco
       </a>
-
-      <nav id="navmenu" class="navmenu">
-        <ul>
-          <li><a href="#hero" class="active">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#resume">Resume</a></li>
-          <li><a href="#services">What I Do</a></li>
-          <li><a href="#portfolio">Portfolio</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      <nav class="nav" id="site-nav" aria-label="Sections">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
       </nav>
-
-      <a class="btn-getstarted" href="#contact">Get In Touch</a>
-
+      <div class="topbar-actions">
+        <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Switch theme">
+          <svg class="moon" aria-hidden="true"><use href="#i-moon"/></svg>
+          <svg class="sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        </button>
+        <a class="btn btn-primary btn-small" href="mailto:j_franco05@outlook.com">Email me</a>
+        <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+          <svg aria-hidden="true"><use href="#i-menu"/></svg>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main class="main">
+  <main id="main">
 
-    <!-- Hero Section -->
-    <section id="hero" class="hero section dark-background">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-name">
+      <div class="wrap">
+        <h1 class="hero-name" id="hero-name">Joshua Franco</h1>
 
-      <img src="assets/img/profile/profile-bg-5.webp" alt="Background image for Joshua Franco's portfolio homepage" data-aos="fade-in">
+        <div class="hero-grid">
+          <div class="hero-intro">
+            <div class="hero-who">
+              <img class="hero-photo" src="/assets/img/joshua-franco-320.webp" width="76" height="76" alt="Joshua Franco in a suit and red tie in front of a Texas Tech building">
+              <p class="hero-role">I lead IT projects and build working software.</p>
+            </div>
 
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div class="row justify-content-center">
-          <div class="col-lg-8 text-center">
-            <h2>Hi, I'm Joshua Franco</h2>
-            <p>I'm <span class="typed" data-typed-items="an IT Student, a Project Manager, a Problem Solver, a Team Builder"></span><span class="typed-cursor" aria-hidden="true"></span></p>
-            <div class="social-links">
-              <a href="https://www.linkedin.com/in/joshua-franco4" aria-label="LinkedIn profile"><i class="bi bi-linkedin"></i></a>
-              <a href="#contact" aria-label="Contact me"><i class="bi bi-envelope"></i></a>
+            <p class="lede">I'm an Information Technology senior at Texas Tech, minoring in Human Resource Development and graduating in December 2026. This summer I led an AI-assisted release tracking project at Gainwell Technologies. This fall I published ApplyKit, a Chrome extension for job seekers, on the Chrome Web Store.</p>
+
+            <ul class="status-list">
+              <li><span class="dot dot-green" aria-hidden="true"></span>Open to full-time IT and project management roles</li>
+              <li><span class="dot dot-amber" aria-hidden="true"></span>CAPM certification in progress</li>
+              <li><span class="dot" aria-hidden="true"></span>Lubbock, Texas, and open to relocation</li>
+            </ul>
+
+            <div class="cta-row">
+              <a class="btn btn-primary" href="#work">See my work</a>
+              <a class="btn btn-ghost" href="mailto:j_franco05@outlook.com">
+                <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email me
+              </a>
+              <div class="social">
+                <a class="icon-btn" href="https://www.linkedin.com/in/joshua-franco4" target="_blank" rel="noopener" aria-label="LinkedIn profile (opens in a new tab)"><svg aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+                <a class="icon-btn" href="https://github.com/JoshuaBFranco" target="_blank" rel="noopener" aria-label="GitHub profile (opens in a new tab)"><svg aria-hidden="true"><use href="#i-github"/></svg></a>
+              </div>
             </div>
           </div>
+
+          <figure class="schedule" aria-labelledby="schedule-title">
+            <div class="schedule-head">
+              <div>
+                <h2 class="schedule-title" id="schedule-title">2026 on one schedule</h2>
+                <p class="schedule-hint">Select a bar to open that project.</p>
+              </div>
+              <ul class="legend">
+                <li><span class="key key-work" aria-hidden="true"></span>Work</li>
+                <li><span class="key key-personal" aria-hidden="true"></span>Personal build</li>
+                <li><span class="key key-course" aria-hidden="true"></span>Course</li>
+                <li><span class="key key-milestone" aria-hidden="true"></span>Milestone</li>
+              </ul>
+            </div>
+
+            <div class="gantt" data-year="2026">
+              <div class="gantt-months" aria-hidden="true">
+                <span><span class="m-long">Jan</span><span class="m-short">J</span></span>
+                <span><span class="m-long">Feb</span><span class="m-short">F</span></span>
+                <span><span class="m-long">Mar</span><span class="m-short">M</span></span>
+                <span><span class="m-long">Apr</span><span class="m-short">A</span></span>
+                <span><span class="m-long">May</span><span class="m-short">M</span></span>
+                <span><span class="m-long">Jun</span><span class="m-short">J</span></span>
+                <span><span class="m-long">Jul</span><span class="m-short">J</span></span>
+                <span><span class="m-long">Aug</span><span class="m-short">A</span></span>
+                <span><span class="m-long">Sep</span><span class="m-short">S</span></span>
+                <span><span class="m-long">Oct</span><span class="m-short">O</span></span>
+                <span><span class="m-long">Nov</span><span class="m-short">N</span></span>
+                <span><span class="m-long">Dec</span><span class="m-short">D</span></span>
+              </div>
+
+              <ol class="gantt-rows">
+                <li class="gantt-row">
+                  <span class="gantt-label">HSI / TRIO SSS assistant</span>
+                  <span class="gantt-track">
+                    <a class="bar bar-cut bar-cont" style="--s:0;--e:12;--i:0" href="#role-ttu" data-tip="Since May 2025, ongoing" aria-label="HSI and TRIO SSS Student Assistant at Texas Tech, since May 2025 and ongoing"></a>
+                  </span>
+                </li>
+                <li class="gantt-row">
+                  <span class="gantt-label">Secret Menu</span>
+                  <span class="gantt-track">
+                    <a class="bar bar-personal bar-cut" style="--s:0;--e:10.9;--i:1" href="#project-secret-menu" data-tip="Since 2025, live site" aria-label="Secret Menu, personal build since 2025, live"></a>
+                    <span class="flag" style="--at:10.85" aria-hidden="true"></span>
+                  </span>
+                </li>
+                <li class="gantt-row">
+                  <span class="gantt-label">Gainwell internship</span>
+                  <span class="gantt-track">
+                    <a class="bar" style="--s:4;--e:8;--i:2" href="#release-intelligence" data-case="release-intelligence" data-tip="May to Aug 2026" aria-label="Gainwell Technologies internship, May to August 2026: open the release intelligence case study"></a>
+                  </span>
+                </li>
+                <li class="gantt-row">
+                  <span class="gantt-label">Assignment Tracker</span>
+                  <span class="gantt-track">
+                    <a class="bar bar-personal" style="--s:5;--e:7.3;--i:3" href="#tracker" data-case="tracker" data-tip="Summer 2026, three online courses" aria-label="Assignment Tracker, summer 2026: open the project"></a>
+                  </span>
+                </li>
+                <li class="gantt-row">
+                  <span class="gantt-label">ISQS 4350 project plan</span>
+                  <span class="gantt-track">
+                    <a class="bar bar-course tip-end" style="--s:7.75;--e:11.4;--i:4" href="#cyber-readiness" data-case="cyber-readiness" data-tip="Fall 2026, team of 3" aria-label="ISQS 4350 cybersecurity readiness project plan, fall 2026: open the project"></a>
+                  </span>
+                </li>
+                <li class="gantt-row">
+                  <span class="gantt-label">ISQS 4351 web labs</span>
+                  <span class="gantt-track">
+                    <a class="bar bar-course tip-end" style="--s:7.75;--e:11.4;--i:5" href="#web-labs" data-case="web-labs" data-tip="Fall 2026" aria-label="ISQS 4351 web development labs, fall 2026: open the project"></a>
+                  </span>
+                </li>
+                <li class="gantt-row">
+                  <span class="gantt-label">ISQS 3358 BI dashboard</span>
+                  <span class="gantt-track">
+                    <a class="bar bar-course tip-end" style="--s:9.4;--e:10.6;--i:6" href="#bi-fraud" data-case="bi-fraud" data-tip="Oct to Nov 2026, team of 5" aria-label="ISQS 3358 bots and online fraud dashboard, October to November 2026: open the project"></a>
+                  </span>
+                </li>
+                <li class="gantt-row">
+                  <span class="gantt-label">ApplyKit</span>
+                  <span class="gantt-track">
+                    <a class="bar bar-personal bar-cont tip-end" style="--s:9;--e:12;--i:7" href="#applykit" data-case="applykit" data-tip="Since Oct 2026, live in Nov" aria-label="ApplyKit, personal build since October 2026, live on the Chrome Web Store since November: open the case study"></a>
+                    <span class="flag" style="--at:10.5" aria-hidden="true"></span>
+                  </span>
+                </li>
+                <li class="gantt-row">
+                  <span class="gantt-label">Graduation</span>
+                  <span class="gantt-track">
+                    <a class="milestone" style="--at:11.4" href="#education" data-tip="Dec 2026" aria-label="Graduation, December 2026"></a>
+                  </span>
+                </li>
+              </ol>
+
+              <div class="today" aria-hidden="true"><span>Today</span></div>
+            </div>
+          </figure>
         </div>
       </div>
+    </section>
 
-    </section><!-- /Hero Section -->
+    <!-- ============ WORK ============ -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="work-title">Selected work</h2>
+          <p class="section-sub">Start with these two. The register below lists everything else from this year.</p>
+        </div>
 
-    <!-- About Section -->
-    <section id="about" class="about section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <span class="subtitle">About Me</span>
-        <h2>About Me</h2>
-        <p>A first-generation Information Technology student at Texas Tech University, focused on the space where technology and people meet. My interest are in project management, process automation, data, AI, and building systems teams actually want to use.</p>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-5">
-          <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="150">
-            <div class="profile-card">
-              <div class="profile-header">
-                <div class="profile-avatar">
-                  <img src="assets/img/profile/profile-square-3.webp" class="img-fluid" alt="Portrait photo of Joshua Franco">
-                  <div class="status-indicator"></div>
-                </div>
-                <h3>Joshua Franco</h3>
-                <span class="role">IT Project Management</span>
-              </div>
-
-              <div class="profile-stats">
-                <div class="stat-item">
-                  <h4>Dec '26</h4>
-                  <p>Graduating</p>
-                </div>
-                <div class="stat-item">
-                  <h4>2</h4>
-                  <p>Campus Roles</p>
-                </div>
-                <div class="stat-item">
-                  <h4>2</h4>
-                  <p>Languages</p>
-                </div>
-              </div>
-
-              <div class="profile-actions">
-                <a href="#resume" class="btn-primary"><i class="bi bi-file-earmark-text"></i> View Resume</a>
-                <a href="#contact" class="btn-secondary"><i class="bi bi-envelope"></i> Contact</a>
-              </div>
-
-              <div class="social-connect">
-                <a href="https://www.linkedin.com/in/joshua-franco4" aria-label="LinkedIn profile"><i class="bi bi-linkedin"></i></a>
-                  <a href="#contact" aria-label="Send me an email"><i class="bi bi-envelope"></i></a>
-              </div>
+        <article class="feature" aria-labelledby="f-applykit">
+          <a class="feature-media" href="#applykit" data-case="applykit" tabindex="-1" aria-hidden="true">
+            <img src="/assets/img/work/applykit.webp" width="1600" height="1000" loading="lazy" alt="">
+          </a>
+          <div class="feature-text">
+            <p class="kicker"><span class="pill pill-live"><span class="dot" aria-hidden="true"></span>Live</span>Personal project</p>
+            <h3 class="feature-title" id="f-applykit">ApplyKit</h3>
+            <p>A Chrome extension for job seekers. You upload your résumé once. ApplyKit finds openings that fit, tailors your résumé to each posting, fills out the application, and tracks where each one stands.</p>
+            <dl class="facts">
+              <div><dt>Role</dt><dd>Solo developer</dd></div>
+              <div><dt>Built</dt><dd>Oct to Nov 2026</dd></div>
+              <div><dt>Latest release</dt><dd>Version 1.13.1</dd></div>
+            </dl>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="#applykit" data-case="applykit">Read the case study</a>
+              <a class="btn btn-ghost" href="https://chromewebstore.google.com/detail/neoajjlokjojjijbdkhccdknjapgbebl" target="_blank" rel="noopener">
+                Chrome Web Store<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg><span class="visually-hidden"> (opens in a new tab)</span>
+              </a>
             </div>
           </div>
+        </article>
 
-          <div class="col-lg-8" data-aos="fade-left" data-aos-delay="200">
-            <div class="content-wrapper">
-              <div class="bio-section">
-                <div class="section-tag">About Me</div>
-                <h2>Technology Works Best When People Do</h2>
-                <p>I'm an <strong>Information Technology</strong> major with a minor in <strong>Human Resource Development</strong> at Texas Tech University's Rawls College of Business, graduating in December 2026. That pairing is what I'm focused on. Most technology projects don't fail because the code is wrong but instead they fail because requirements were unclear, stakeholders weren't aligned, or nobody asked the people doing the work what they actually needed.</p>
-                <p>This past summer I interned as an <strong>IT Project Management Intern at Gainwell Technologies</strong>, where I built SharePoint and Power Automate workflows for the PMO and led development of an AI-assisted release intelligence platform, coordinating a team of software developers and business analysts. On campus, I serve as an HSI / TRIO SSS Student Assistant and as Secretary of the Men's Soccer Club.</p>
-                <p>I grew up in Houston, raised by a single mother, and I'm the first in my family to attend college. That background shapes how I lead, how I ask questions early, how I make sure quieter voices get heard, and why I care about people in my shoes.</p>
-              </div>
-
-              <div class="details-grid">
-                <div class="detail-item" data-aos="fade-up" data-aos-delay="250">
-                  <i class="bi bi-briefcase"></i>
-                  <div class="detail-content">
-                    <span>Experience</span>
-                    <strong>PM Internship</strong>
-                  </div>
-                </div>
-
-                <div class="detail-item" data-aos="fade-up" data-aos-delay="300">
-                  <i class="bi bi-mortarboard"></i>
-                  <div class="detail-content">
-                    <span>Degree</span>
-                    <strong>B.B.A. Information Technology</strong>
-                  </div>
-                </div>
-
-                <div class="detail-item" data-aos="fade-up" data-aos-delay="350">
-                  <i class="bi bi-geo-alt"></i>
-                  <div class="detail-content">
-                    <span>Based In</span>
-                    <strong>Lubbock, Texas</strong>
-                  </div>
-                </div>
-
-                <div class="detail-item" data-aos="fade-up" data-aos-delay="100">
-                  <i class="bi bi-envelope"></i>
-                  <div class="detail-content">
-                    <span>Email</span>
-                    <strong>j_franco05@outlook.com</strong>
-                  </div>
-                </div>
-
-                <div class="detail-item" data-aos="fade-up" data-aos-delay="150">
-                  <i class="bi bi-translate"></i>
-                  <div class="detail-content">
-                    <span>Languages</span>
-                    <strong>English &amp; Spanish</strong>
-                  </div>
-                </div>
-
-                <div class="detail-item" data-aos="fade-up" data-aos-delay="200">
-                  <i class="bi bi-calendar-check"></i>
-                  <div class="detail-content">
-                    <span>Availability</span>
-                    <strong>Open to Full-Time Roles</strong>
-                  </div>
-                </div>
-              </div>
-
-              <div class="skills-showcase" data-aos="fade-up" data-aos-delay="250">
-                <div class="section-tag">Core Skills</div>
-                <h3>Core Competencies</h3>
-
-                <div class="skills-list skills-animation">
-                  <div class="skill-item">
-                    <div class="skill-info">
-                      <span class="skill-name">Project Management &amp; Agile Delivery</span>
-                      <span class="skill-percent">90%</span>
-                    </div>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" aria-label="Project management and agile delivery proficiency" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                  </div>
-
-                  <div class="skill-item">
-                    <div class="skill-info">
-                      <span class="skill-name">Microsoft Power Platform &amp; SharePoint</span>
-                      <span class="skill-percent">85%</span>
-                    </div>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" aria-label="Microsoft Power Platform and SharePoint proficiency" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                  </div>
-
-                  <div class="skill-item">
-                    <div class="skill-info">
-                      <span class="skill-name">Business Analysis &amp; Requirements</span>
-                      <span class="skill-percent">85%</span>
-                    </div>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" aria-label="Business analysis and requirements gathering proficiency" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                  </div>
-
-                  <div class="skill-item">
-                    <div class="skill-info">
-                      <span class="skill-name">SQL, PostgreSQL &amp; Data Reporting</span>
-                      <span class="skill-percent">80%</span>
-                    </div>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" aria-label="SQL, PostgreSQL and data reporting proficiency" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                  </div>
-
-                  <div class="skill-item">
-                    <div class="skill-info">
-                      <span class="skill-name">Web Development &amp; Python</span>
-                      <span class="skill-percent">75%</span>
-                    </div>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" aria-label="Web development and Python proficiency" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
+        <article class="feature flip" aria-labelledby="f-release">
+          <a class="feature-media" href="#release-intelligence" data-case="release-intelligence" tabindex="-1" aria-hidden="true">
+            <img src="/assets/img/work/release-intelligence.webp" width="1600" height="1000" loading="lazy" alt="">
+          </a>
+          <div class="feature-text">
+            <p class="kicker">Gainwell Technologies internship</p>
+            <h3 class="feature-title" id="f-release">Release intelligence platform</h3>
+            <p>Engineers on a healthcare IT team wrote release summaries by hand from GitHub commits and Azure DevOps work items. I led the developers and business analysts who built an AI-assisted tool to draft those summaries, with each line traced to its source commit.</p>
+            <dl class="facts">
+              <div><dt>Role</dt><dd>Project lead</dd></div>
+              <div><dt>When</dt><dd>May to Aug 2026</dd></div>
+              <div><dt>Result</dt><dd>Est. 80% less manual release tracking</dd></div>
+            </dl>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="#release-intelligence" data-case="release-intelligence">Read the case study</a>
             </div>
+          </div>
+        </article>
+
+        <div class="register-head">
+          <div>
+            <h3 class="register-title" id="register-title">Project register</h3>
+            <p class="section-sub" id="register-count" aria-live="polite">Showing 7 projects</p>
+          </div>
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter" type="button" data-filter="pm" aria-pressed="false">Project management</button>
+            <button class="filter" type="button" data-filter="software" aria-pressed="false">Software</button>
+            <button class="filter" type="button" data-filter="data" aria-pressed="false">Data and automation</button>
           </div>
         </div>
 
+        <div class="register-cols" aria-hidden="true">
+          <span>Project</span><span>Where</span><span>My role</span><span>Year</span><span></span>
+        </div>
+        <ul class="register" aria-labelledby="register-title">
+          <li data-tags="pm" id="project-cyber">
+            <a class="reg-row" href="#cyber-readiness" data-case="cyber-readiness">
+              <span class="reg-main">
+                <span class="reg-title">Cybersecurity readiness dashboard plan</span>
+                <span class="reg-sub">A ten-week plan for a tool that scores a small business's cyber readiness.</span>
+              </span>
+              <span class="reg-cell"><span class="cell-label">Where: </span>ISQS 4350, team of 3</span>
+              <span class="reg-cell"><span class="cell-label">Role: </span>WBS, schedule, and risk plan</span>
+              <span class="reg-year">2026</span>
+              <span class="reg-go" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
+            </a>
+          </li>
+          <li data-tags="data software" id="project-bi">
+            <a class="reg-row" href="#bi-fraud" data-case="bi-fraud">
+              <span class="reg-main">
+                <span class="reg-title">Bots and online fraud</span>
+                <span class="reg-sub">Is online shopping fraud growing because of bots? A data pipeline and dashboard to test it.</span>
+              </span>
+              <span class="reg-cell"><span class="cell-label">Where: </span>ISQS 3358, team of 5</span>
+              <span class="reg-cell"><span class="cell-label">Role: </span>Data pipeline and dashboard</span>
+              <span class="reg-year">2026</span>
+              <span class="reg-go" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
+            </a>
+          </li>
+          <li data-tags="pm data" id="project-pmo">
+            <a class="reg-row" href="#pmo-intake" data-case="pmo-intake">
+              <span class="reg-main">
+                <span class="reg-title">PMO intake automation</span>
+                <span class="reg-sub">One intake form and approval flow in place of email chains and spreadsheets.</span>
+              </span>
+              <span class="reg-cell"><span class="cell-label">Where: </span>Gainwell Technologies</span>
+              <span class="reg-cell"><span class="cell-label">Role: </span>Designer and builder</span>
+              <span class="reg-year">2026</span>
+              <span class="reg-go" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
+            </a>
+          </li>
+          <li data-tags="software" id="project-web">
+            <a class="reg-row" href="#web-labs" data-case="web-labs">
+              <span class="reg-main">
+                <span class="reg-title">Web development labs</span>
+                <span class="reg-sub">A Python and MySQL app with login, an API-driven chart, and a security test of a class app.</span>
+              </span>
+              <span class="reg-cell"><span class="cell-label">Where: </span>ISQS 4351</span>
+              <span class="reg-cell"><span class="cell-label">Role: </span>Developer</span>
+              <span class="reg-year">2026</span>
+              <span class="reg-go" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
+            </a>
+          </li>
+          <li data-tags="pm" id="project-costa-rica">
+            <a class="reg-row" href="#costa-rica" data-case="costa-rica">
+              <span class="reg-main">
+                <span class="reg-title">TTU Costa Rica Summer Field School</span>
+                <span class="reg-sub">A study abroad program design and the social campaign to fill it.</span>
+              </span>
+              <span class="reg-cell"><span class="cell-label">Where: </span>MKT 3350, team of 4</span>
+              <span class="reg-cell"><span class="cell-label">Role: </span>Program design and campaign</span>
+              <span class="reg-year">2026</span>
+              <span class="reg-go" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
+            </a>
+          </li>
+          <li data-tags="software" id="project-secret-menu">
+            <a class="reg-row" href="https://secretmenu.exposed/" target="_blank" rel="noopener">
+              <span class="reg-main">
+                <span class="reg-title">Secret Menu <span class="pill pill-live"><span class="dot" aria-hidden="true"></span>Live</span></span>
+                <span class="reg-sub">A publishing site for my girlfriend's poetry, stories, and papers, built on Supabase and Netlify.</span>
+              </span>
+              <span class="reg-cell"><span class="cell-label">Where: </span>Personal</span>
+              <span class="reg-cell"><span class="cell-label">Role: </span>Solo developer</span>
+              <span class="reg-year">2025–26</span>
+              <span class="reg-go" aria-hidden="true"><svg><use href="#i-external"/></svg></span>
+              <span class="visually-hidden">(visit secretmenu.exposed in a new tab)</span>
+            </a>
+          </li>
+          <li data-tags="software" id="project-tracker">
+            <a class="reg-row" href="#tracker" data-case="tracker">
+              <span class="reg-main">
+                <span class="reg-title">Assignment Tracker</span>
+                <span class="reg-sub">A React dashboard that kept three summer courses' deadlines in one place.</span>
+              </span>
+              <span class="reg-cell"><span class="cell-label">Where: </span>Personal</span>
+              <span class="reg-cell"><span class="cell-label">Role: </span>Solo developer</span>
+              <span class="reg-year">2026</span>
+              <span class="reg-go" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
+            </a>
+          </li>
+        </ul>
+        <p class="register-empty" id="register-empty" hidden>No projects match this filter.</p>
       </div>
+    </section>
 
-    </section><!-- /About Section -->
-
-    <!-- Resume Section -->
-    <section id="resume" class="resume section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <span class="subtitle">Resume</span>
-        <h2>Resume</h2>
-        <p>Where I've worked, what I've studied, and the credentials I'm building toward a career in IT project management.</p>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-5">
-          <div class="col-lg-6">
-            <div class="experience-section">
-              <div class="section-header" data-aos="fade-right" data-aos-delay="200">
-                <div class="header-content">
-                  <span class="section-badge">Experience</span>
-                  <h2>Professional Journey</h2>
-                  <p>Roles that have shaped how I lead projects, work with stakeholders, and turn messy processes into something that runs.</p>
-                </div>
-              </div>
-
-              <div class="experience-cards">
-                <div class="exp-card featured" data-aos="zoom-in" data-aos-delay="300">
-                  <div class="card-header">
-                    <div class="company-logo">
-                      <i class="bi bi-buildings"></i>
-                    </div>
-                    <div class="period-badge">Current</div>
-                  </div>
-                  <div class="card-body">
-                    <h3>HSI / TRIO SSS Student Assistant</h3>
-                    <p class="company-name">Texas Tech University</p>
-                    <span class="duration">Present</span>
-                    <p class="description">Coordinate programming and student outreach supporting Hispanic-Serving Institution initiatives across campus. Manage day-to-day operations, support event logistics, and help connect students to university resources.</p>
-                    <div class="skills-tags">
-                      <span class="skill-tag">Leadership</span>
-                      <span class="skill-tag">Program Coordination</span>
-                      <span class="skill-tag">Student Outreach</span>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="exp-card" data-aos="zoom-in" data-aos-delay="350">
-                  <div class="card-header">
-                    <div class="company-logo">
-                      <i class="bi bi-hospital"></i>
-                    </div>
-                  </div>
-                  <div class="card-body">
-                    <h3>IT Project Management Intern</h3>
-                    <p class="company-name">Gainwell Technologies</p>
-                    <span class="duration">May 2026 &ndash; August 2026</span>
-                    <p class="description">Built SharePoint and Power Automate workflows for the PMO, reducing manual reporting overhead. Led development of an AI-assisted release intelligence platform, directing a team of software developers and business analysts through requirements, build, and delivery.</p>
-                    <div class="skills-tags">
-                      <span class="skill-tag">Healthcare IT</span>
-                      <span class="skill-tag">Power Automate</span>
-                      <span class="skill-tag">SharePoint</span>
-                    </div>
-                  </div>
-                </div>
-
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-6">
-            <div class="education-section">
-              <div class="section-header" data-aos="fade-left" data-aos-delay="200">
-                <div class="header-content">
-                  <span class="section-badge">Education</span>
-                  <h2>Academic Background</h2>
-                  <p>Coursework at the intersection of information systems and people development, plus the certifications I'm pursuing next.</p>
-                </div>
-              </div>
-
-              <div class="education-timeline" data-aos="fade-left" data-aos-delay="300">
-                <div class="timeline-track">
-                  <div class="timeline-item">
-                    <div class="timeline-marker">
-                      <i class="bi bi-mortarboard-fill"></i>
-                    </div>
-                    <div class="timeline-content">
-                      <div class="education-meta">
-                        <span class="year-range">2023 - 2026</span>
-                        <span class="degree-level">Bachelor</span>
-                      </div>
-                      <h4>B.B.A. Information Technology</h4>
-                      <p class="institution">Rawls College of Business, Texas Tech University</p>
-                      <p class="description">Minor in Human Resource Development. Relevant coursework: Information Systems Project Management, Web Design &amp; Implementation, Database Management, Principles of Leadership, and Supply Chain &amp; Operations Management.</p>
-                      <div class="achievement">
-                        <i class="bi bi-award"></i>
-                        <span>Graduating December 2026</span>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div class="timeline-item">
-                    <div class="timeline-marker">
-                      <i class="bi bi-trophy-fill"></i>
-                    </div>
-                    <div class="timeline-content">
-                      <div class="education-meta">
-                        <span class="year-range">Present</span>
-                        <span class="degree-level">Involvement</span>
-                      </div>
-                      <h4>Secretary, Men's Soccer Club</h4>
-                      <p class="institution">Texas Tech University</p>
-                      <p class="description">Manage club communications, rosters, and scheduling for a competitive student organization, coordinating between officers, members, and university recreation staff.</p>
-                    </div>
-                  </div>
-
-                  <div class="timeline-item">
-                    <div class="timeline-marker">
-                      <i class="bi bi-patch-check-fill"></i>
-                    </div>
-                    <div class="timeline-content">
-                      <div class="education-meta">
-                        <span class="year-range">2026</span>
-                        <span class="degree-level">Certifications</span>
-                      </div>
-                      <h4>Professional Certifications</h4>
-                      <div class="certifications-list">
-                        <div class="cert-item">
-                          <span class="cert-name">CAPM (Certified Associate in Project Management)</span>
-                          <span class="cert-year">In Progress</span>
-                        </div>
-                        <div class="cert-item">
-                          <span class="cert-name">PMP (Project Management Professional)</span>
-                          <span class="cert-year">Long-term</span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="wrap split">
+        <div class="section-head">
+          <h2 class="section-title" id="experience-title">Experience</h2>
+          <p class="section-sub">An internship in healthcare IT, campus work with first-generation students, and a club I help run.</p>
         </div>
 
+        <div class="roles">
+          <article class="role" id="role-gainwell">
+            <p class="role-when">May to Aug 2026</p>
+            <div>
+              <h3 class="role-title">IT Project Management Intern</h3>
+              <p class="role-org">Gainwell Technologies, Irving, Texas</p>
+              <ul>
+                <li>Led the developers and business analysts who built an AI-assisted release intelligence platform on GitHub and Azure DevOps data. We cut manual release-tracking effort by an estimated 80%.</li>
+                <li>Designed and deployed a PMO intake platform in SharePoint, Microsoft Lists, and Power Automate, and wrote its user guides and training materials.</li>
+                <li>Evaluated more than ten AI and developer-productivity tools and presented recommendations to project leadership.</li>
+                <li>Mapped processes and workflows in Visio and Lucidchart for project planning and user acceptance testing.</li>
+              </ul>
+              <p class="role-link"><a href="#release-intelligence" data-case="release-intelligence">Read the release intelligence case study</a></p>
+            </div>
+          </article>
+
+          <article class="role" id="role-ttu">
+            <p class="role-when">May 2025 to now</p>
+            <div>
+              <h3 class="role-title">HSI / TRIO SSS Student Assistant</h3>
+              <p class="role-org">Texas Tech University, Lubbock</p>
+              <ul>
+                <li>Plan and run campus and community events for Hispanic-Serving Institution initiatives, including programs with more than 200 attendees.</li>
+                <li>Plan graduate-school visit trips for TRIO SSS students, from itineraries and lodging to the budget.</li>
+                <li>Built digital tracking for event sign-ins and reporting.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="role" id="role-soccer">
+            <p class="role-when">Now</p>
+            <div>
+              <h3 class="role-title">Secretary, Men's Soccer Club</h3>
+              <p class="role-org">Texas Tech University</p>
+              <ul>
+                <li>Manage club communications, rosters, and scheduling, working between officers, members, and university recreation staff.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
       </div>
+    </section>
 
-    </section><!-- /Resume Section -->
-
-    <!-- Services Section -->
-    <section id="services" class="services section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <span class="subtitle">What I Do</span>
-        <h2>What I Do</h2>
-        <p>The areas I work in and keep building on &mdash; a mix of project delivery, automation, and the people side of technology.</p>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-4">
-          <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="100">
-            <div class="service-item">
-              <div class="icon-wrapper">
-                <i class="bi bi-kanban"></i>
-              </div>
-              <h4>IT Project Management</h4>
-              <p>Planning, scoping, and delivering technology projects &mdash; timelines, stakeholder updates, and keeping scope honest from kickoff through release.</p>
-              <a href="#portfolio" class="read-more">
-                <span>See My Work</span>
-                <i class="bi bi-arrow-right"></i>
-              </a>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="200">
-            <div class="service-item featured">
-              <div class="featured-tag">Featured</div>
-              <div class="icon-wrapper">
-                <i class="bi bi-gear-wide-connected"></i>
-              </div>
-              <h4>Process Automation</h4>
-              <p>Building Power Automate and SharePoint workflows that replace manual, repetitive steps with something that runs on its own.</p>
-              <a href="#portfolio" class="read-more">
-                <span>See My Work</span>
-                <i class="bi bi-arrow-right"></i>
-              </a>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="300">
-            <div class="service-item">
-              <div class="icon-wrapper">
-                <i class="bi bi-clipboard-data"></i>
-              </div>
-              <h4>Business Analysis</h4>
-              <p>Turning vague asks into clear requirements. Interviewing stakeholders, documenting workflows, and making sure developers build the right thing.</p>
-              <a href="#portfolio" class="read-more">
-                <span>See My Work</span>
-                <i class="bi bi-arrow-right"></i>
-              </a>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="400">
-            <div class="service-item">
-              <div class="icon-wrapper">
-                <i class="bi bi-code-slash"></i>
-              </div>
-              <h4>Web &amp; App Development</h4>
-              <p>Full-stack builds with HTML, CSS, JavaScript, and React, backed by Supabase and PostgreSQL, deployed through GitHub and Netlify.</p>
-              <a href="#portfolio" class="read-more">
-                <span>See My Work</span>
-                <i class="bi bi-arrow-right"></i>
-              </a>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="100">
-            <div class="service-item">
-              <div class="icon-wrapper">
-                <i class="bi bi-bar-chart-line"></i>
-              </div>
-              <h4>Data &amp; Reporting</h4>
-              <p>Writing SQL, building dashboards, and turning raw project data into something leadership can actually make decisions from.</p>
-              <a href="#portfolio" class="read-more">
-                <span>See My Work</span>
-                <i class="bi bi-arrow-right"></i>
-              </a>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="200">
-            <div class="service-item">
-              <div class="icon-wrapper">
-                <i class="bi bi-people"></i>
-              </div>
-              <h4>Team &amp; People Development</h4>
-              <p>Where my HRD minor comes in &mdash; onboarding, training materials, and mentoring, especially for first-generation students.</p>
-              <a href="#portfolio" class="read-more">
-                <span>See My Work</span>
-                <i class="bi bi-arrow-right"></i>
-              </a>
-            </div>
-          </div>
-
+    <!-- ============ EDUCATION ============ -->
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="wrap split">
+        <div class="section-head">
+          <h2 class="section-title" id="education-title">Education</h2>
+          <p class="section-sub">My degree, and what I learned in my IT classes this fall.</p>
         </div>
 
-        <div class="row mt-5">
-          <div class="col-12" data-aos="fade-up" data-aos-delay="200">
-            <div class="cta-box">
-              <div class="row align-items-center">
-                <div class="col-lg-8">
-                  <h3>Looking for a December 2026 Grad?</h3>
-                  <p>I'm seeking full-time IT project management and implementation roles. Let's talk about what your team needs.</p>
-                </div>
-                <div class="col-lg-4 text-lg-end text-center">
-                  <a href="#contact" class="cta-btn">Get In Touch</a>
-                </div>
-              </div>
+        <div>
+          <div class="degree">
+            <h3 class="degree-title">B.B.A. in Information Technology</h3>
+            <p>Minor in Human Resource Development. Rawls College of Business, Texas Tech University.</p>
+            <p class="degree-meta">
+              <span><span class="dot dot-red" aria-hidden="true"></span>Graduating December 2026</span>
+              <span>Dean's List, three semesters</span>
+            </p>
+          </div>
+
+          <h3 class="subhead">This fall in my IT classes</h3>
+          <div class="courses">
+            <div class="course">
+              <span class="course-code">ISQS 4350</span>
+              <span class="course-name">Information Systems Project Management</span>
+              <ul>
+                <li>Wrote a team charter and a work breakdown structure</li>
+                <li>Built a network diagram and found the critical path</li>
+                <li>Planned resources and risks, and compared waterfall, agile, and hybrid delivery</li>
+                <li>Planned status reporting with burn-down charts and schedule variance</li>
+              </ul>
+            </div>
+            <div class="course">
+              <span class="course-code">ISQS 4351</span>
+              <span class="course-name">Web Design and Implementation</span>
+              <ul>
+                <li>Built responsive pages with Bootstrap 5 and SASS</li>
+                <li>Validated forms and built small apps in JavaScript</li>
+                <li>Wrote server-side Python with MySQL, including login and sessions</li>
+                <li>Charted REST API data and tested an app for SQL injection and XSS</li>
+              </ul>
+            </div>
+            <div class="course">
+              <span class="course-code">ISQS 3358</span>
+              <span class="course-name">Business Intelligence</span>
+              <ul>
+                <li>Built a Python ETL pipeline across six public data sources</li>
+                <li>Cleaned the data and logged 58 inconsistencies</li>
+                <li>Tested relationships with correlation and p-values</li>
+                <li>Designed a dashboard for a general audience</li>
+              </ul>
             </div>
           </div>
-        </div>
 
-      </div>
+          <p class="more-courses"><strong>Other coursework:</strong> Information Systems Analysis and Design (SDLC and Scrum), Principles of Leadership, Supply Chain and Operations Management, Applied Business Economics, and Marketing for a Global Marketplace.</p>
 
-    </section><!-- /Services Section -->
-
-    <!-- Portfolio Section -->
-    <section id="portfolio" class="portfolio section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <span class="subtitle">Portfolio</span>
-        <h2>Projects</h2>
-        <p>Work from my internship, coursework, and personal projects &mdash; the things I've actually built and shipped.</p>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
-          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="200">
-            <li data-filter="*" class="filter-active">All Work</li>
-            <li data-filter=".filter-pm">Project Management</li>
-            <li data-filter=".filter-automation">Automation</li>
-            <li data-filter=".filter-development">Development</li>
+          <h3 class="subhead">Certifications</h3>
+          <ul class="certs">
+            <li><span class="cert-name">Certified Associate in Project Management (CAPM), PMI</span><span class="cert-status amber"><span class="dot dot-amber" aria-hidden="true"></span>In progress</span></li>
+            <li><span class="cert-name">Project Management Professional (PMP), PMI</span><span class="cert-status muted">Long-term goal</span></li>
           </ul>
-
-          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="300">
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-development">
-              <div class="portfolio-card">
-                <div class="portfolio-image-container">
-                  <img src="assets/img/portfolio/portfolio-1.webp" alt="Secret Menu project thumbnail" class="img-fluid" loading="lazy">
-                  <div class="portfolio-overlay">
-                    <div class="portfolio-info">
-                      <span class="project-category">Personal Project</span>
-                      <h4>Secret Menu</h4>
-                    </div>
-                    <div class="portfolio-actions">
-                      <a href="#" class="portfolio-link" data-bs-toggle="modal" data-bs-target="#pm-secret" aria-label="Read more about Secret Menu">
-                        <i class="bi bi-plus-lg"></i>
-                      </a>
-                      <a href="https://secretmenu.exposed/" class="portfolio-details" target="_blank" rel="noopener" aria-label="Visit the live Secret Menu site">
-                        <i class="bi bi-box-arrow-up-right"></i>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-                <div class="portfolio-meta">
-                  <div class="project-tags">
-                    <span class="tag">Supabase</span>
-                    <span class="tag">JavaScript</span>
-                    <span class="tag">Netlify</span>
-                  </div>
-                  <div class="project-year">2026</div>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-pm">
-              <div class="portfolio-card">
-                <div class="portfolio-image-container">
-                  <img src="assets/img/portfolio/portfolio-2.webp" alt="Release Intelligence Platform project thumbnail" class="img-fluid" loading="lazy">
-                  <div class="portfolio-overlay">
-                    <div class="portfolio-info">
-                      <span class="project-category">Gainwell Technologies</span>
-                      <h4>Release Intelligence Platform</h4>
-                    </div>
-                    <div class="portfolio-actions">
-                      <a href="#" class="portfolio-link" data-bs-toggle="modal" data-bs-target="#pm-release" aria-label="Read more about Release Intelligence Platform">
-                        <i class="bi bi-plus-lg"></i>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-                <div class="portfolio-meta">
-                  <div class="project-tags">
-                    <span class="tag">Project Leadership</span>
-                    <span class="tag">Requirements</span>
-                    <span class="tag">AI Tooling</span>
-                  </div>
-                  <div class="project-year">2026</div>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-automation">
-              <div class="portfolio-card">
-                <div class="portfolio-image-container">
-                  <img src="assets/img/portfolio/portfolio-3.webp" alt="PMO Workflow Automation project thumbnail" class="img-fluid" loading="lazy">
-                  <div class="portfolio-overlay">
-                    <div class="portfolio-info">
-                      <span class="project-category">Gainwell Technologies</span>
-                      <h4>PMO Workflow Automation</h4>
-                    </div>
-                    <div class="portfolio-actions">
-                      <a href="#" class="portfolio-link" data-bs-toggle="modal" data-bs-target="#pm-workflow" aria-label="Read more about PMO Workflow Automation">
-                        <i class="bi bi-plus-lg"></i>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-                <div class="portfolio-meta">
-                  <div class="project-tags">
-                    <span class="tag">Power Automate</span>
-                    <span class="tag">SharePoint</span>
-                    <span class="tag">Process Design</span>
-                  </div>
-                  <div class="project-year">2026</div>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-development">
-              <div class="portfolio-card">
-                <div class="portfolio-image-container">
-                  <img src="assets/img/portfolio/portfolio-5.webp" alt="Assignment Tracker project thumbnail" class="img-fluid" loading="lazy">
-                  <div class="portfolio-overlay">
-                    <div class="portfolio-info">
-                      <span class="project-category">Personal Project</span>
-                      <h4>Assignment Tracker</h4>
-                    </div>
-                    <div class="portfolio-actions">
-                      <a href="#" class="portfolio-link" data-bs-toggle="modal" data-bs-target="#pm-tracker" aria-label="Read more about Assignment Tracker">
-                        <i class="bi bi-plus-lg"></i>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-                <div class="portfolio-meta">
-                  <div class="project-tags">
-                    <span class="tag">React</span>
-                    <span class="tag">JavaScript</span>
-                  </div>
-                  <div class="project-year">2026</div>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-development">
-              <div class="portfolio-card">
-                <div class="portfolio-image-container">
-                  <img src="assets/img/portfolio/portfolio-4.webp" alt="Biotech Stock Scanner project thumbnail" class="img-fluid" loading="lazy">
-                  <div class="portfolio-overlay">
-                    <div class="portfolio-info">
-                      <span class="project-category">Personal Project</span>
-                      <h4>Biotech Stock Scanner</h4>
-                    </div>
-                    <div class="portfolio-actions">
-                      <a href="#" class="portfolio-link" data-bs-toggle="modal" data-bs-target="#pm-scanner" aria-label="Read more about Biotech Stock Scanner">
-                        <i class="bi bi-plus-lg"></i>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-                <div class="portfolio-meta">
-                  <div class="project-tags">
-                    <span class="tag">Python</span>
-                    <span class="tag">REST APIs</span>
-                  </div>
-                  <div class="project-year">2026</div>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-development">
-              <div class="portfolio-card">
-                <div class="portfolio-image-container">
-                  <img src="assets/img/portfolio/portfolio-6.webp" alt="This Portfolio Site project thumbnail" class="img-fluid" loading="lazy">
-                  <div class="portfolio-overlay">
-                    <div class="portfolio-info">
-                      <span class="project-category">ISQS 4351 Coursework</span>
-                      <h4>This Portfolio Site</h4>
-                    </div>
-                    <div class="portfolio-actions">
-                      <a href="#" class="portfolio-link" data-bs-toggle="modal" data-bs-target="#pm-site" aria-label="Read more about This Portfolio Site">
-                        <i class="bi bi-plus-lg"></i>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-                <div class="portfolio-meta">
-                  <div class="project-tags">
-                    <span class="tag">Bootstrap 5</span>
-                    <span class="tag">HTML &amp; CSS</span>
-                  </div>
-                  <div class="project-year">2026</div>
-                </div>
-              </div>
-            </div>
-
-          </div>
-
         </div>
-
-        <div class="portfolio-bottom" data-aos="fade-up" data-aos-delay="400">
-          <div class="row align-items-center">
-            <div class="col-lg-8">
-              <h3>Like what you see?</h3>
-              <p>I'm always glad to talk through a project, a role, or how I approach getting things delivered.</p>
-            </div>
-            <div class="col-lg-4 text-lg-end">
-              <a href="#contact" class="btn btn-accent">Let's Connect</a>
-            </div>
-          </div>
-        </div>
-
       </div>
+    </section>
 
-    </section><!-- /Portfolio Section -->
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <span class="subtitle">Contact</span>
-        <h2>Get In Touch</h2>
-        <p>Recruiting, collaborating, or just curious about something on this page &mdash; send a message and I'll get back to you.</p>
-      </div><!-- End Section Title -->
-
-      <div class="container">
-
-        <div class="row gy-4">
-
-          <div class="col-lg-4">
-            <div class="info-item">
-              <div class="icon-wrapper">
-                <i class="bi bi-geo-alt"></i>
-              </div>
-              <div>
-                <h3>Location</h3>
-                <p>Lubbock, Texas &mdash; open to relocation</p>
-              </div>
-            </div>
-
-            <div class="info-item">
-              <div class="icon-wrapper">
-                <i class="bi bi-linkedin"></i>
-              </div>
-              <div>
-                <h3>Connect</h3>
-                <p>linkedin.com/in/joshua-franco4</p>
-              </div>
-            </div>
-
-            <div class="info-item">
-              <div class="icon-wrapper">
-                <i class="bi bi-envelope"></i>
-              </div>
-              <div>
-                <h3>Email Me</h3>
-                <p>j_franco05@outlook.com</p>
-              </div>
-            </div>
-
-          </div>
-
-          <div class="col-lg-8">
-            <form action="forms/contact.php" method="post" class="php-email-form">
-              <div class="row gy-4">
-
-                <div class="col-md-6">
-                  <label for="name-field" class="visually-hidden">Your Name</label>
-                  <input type="text" name="name" id="name-field" class="form-control" placeholder="Your Name" required="">
-                </div>
-
-                <div class="col-md-6">
-                  <label for="email-field" class="visually-hidden">Your Email</label>
-                  <input type="email" class="form-control" name="email" id="email-field" placeholder="Your Email" required="">
-                </div>
-
-                <div class="col-md-12">
-                  <label for="subject-field" class="visually-hidden">Subject</label>
-                  <input type="text" class="form-control" name="subject" id="subject-field" placeholder="Subject" required="">
-                </div>
-
-                <div class="col-md-12">
-                  <label for="message-field" class="visually-hidden">Message</label>
-                  <textarea class="form-control" name="message" id="message-field" rows="6" placeholder="Message" required=""></textarea>
-                </div>
-
-                <div class="col-md-12 text-center">
-                  <div class="loading">Loading</div>
-                  <div class="error-message"></div>
-                  <div class="sent-message">Your message has been sent. Thank you!</div>
-
-                  <button type="submit">Send Message</button>
-                </div>
-
-              </div>
-            </form>
-          </div>
-
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="wrap split">
+        <div class="section-head">
+          <h2 class="section-title" id="skills-title">Skills</h2>
+          <p class="section-sub">Methods and tools I've used on real projects and in class.</p>
         </div>
 
+        <div class="toolkit">
+          <div class="tool-group">
+            <h3>Plan and lead</h3>
+            <ul class="chips">
+              <li>Project charters</li>
+              <li>Work breakdown structures</li>
+              <li>Network diagrams and critical path</li>
+              <li>Risk registers</li>
+              <li>Hybrid and agile delivery</li>
+              <li>Status reports and burn-downs</li>
+              <li>Requirements gathering</li>
+              <li>Visio and Lucidchart</li>
+            </ul>
+          </div>
+          <div class="tool-group">
+            <h3>Build</h3>
+            <ul class="chips">
+              <li>HTML and CSS</li>
+              <li>JavaScript</li>
+              <li>React</li>
+              <li>Bootstrap 5 and SASS</li>
+              <li>Python</li>
+              <li>Chrome extensions (Manifest V3)</li>
+              <li>Supabase and PostgreSQL</li>
+              <li>MySQL</li>
+              <li>REST APIs and OAuth</li>
+              <li>Git and GitHub</li>
+              <li>Netlify</li>
+            </ul>
+          </div>
+          <div class="tool-group">
+            <h3>Data and automation</h3>
+            <ul class="chips">
+              <li>SQL</li>
+              <li>Python ETL</li>
+              <li>Data cleaning</li>
+              <li>Correlation analysis</li>
+              <li>Dashboards and Chart.js</li>
+              <li>SharePoint and Microsoft Lists</li>
+              <li>Power Automate</li>
+              <li>Azure DevOps</li>
+            </ul>
+          </div>
+          <div class="tool-group">
+            <h3>People</h3>
+            <ul class="chips">
+              <li>User guides and training</li>
+              <li>Stakeholder updates</li>
+              <li>Event and trip planning</li>
+              <li>English and Spanish</li>
+            </ul>
+          </div>
+        </div>
       </div>
+    </section>
 
-    </section><!-- /Contact Section -->
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap about">
+        <img class="about-photo" src="/assets/img/joshua-franco-640.webp" width="640" height="640" loading="lazy" alt="Portrait of Joshua Franco">
+        <div>
+          <h2 class="about-statement" id="about-title">Technology works best when people do.</h2>
+          <div class="about-copy">
+            <p>I'm an Information Technology major with a minor in Human Resource Development at Texas Tech's Rawls College of Business. That pairing is what I'm focused on. Most technology projects fail on the people side: unclear requirements, stakeholders who weren't aligned, or no one asking the people doing the work what they needed.</p>
+            <p>I grew up in Houston, raised by a single mother, and I'm the first in my family to go to college. That background shapes how I lead. I ask questions early, I make sure quieter voices get heard, and I care about people in my shoes.</p>
+            <p>Long term, I want to lead technology work in a senior role and mentor first-generation students on the way up.</p>
+          </div>
+          <ul class="about-facts">
+            <li><span>Based in</span><b>Lubbock, Texas</b></li>
+            <li><span>From</span><b>Houston, Texas</b></li>
+            <li><span>Languages</span><b>English and Spanish</b></li>
+            <li><span>Outside class</span><b>Soccer and DIY projects</b></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact">
+        <div>
+          <h2 class="section-title" id="contact-title">Get in touch</h2>
+          <p class="section-sub">I'm looking for full-time IT and project management roles, including rotational programs. Send a message here or email me.</p>
+          <ul class="contact-lines">
+            <li>
+              <svg aria-hidden="true"><use href="#i-mail"/></svg>
+              <div><span>Email</span><a href="mailto:j_franco05@outlook.com">j_franco05@outlook.com</a><button class="copy-btn" type="button" data-copy="j_franco05@outlook.com">Copy</button></div>
+            </li>
+            <li>
+              <svg aria-hidden="true"><use href="#i-linkedin"/></svg>
+              <div><span>LinkedIn</span><a href="https://www.linkedin.com/in/joshua-franco4" target="_blank" rel="noopener">linkedin.com/in/joshua-franco4</a></div>
+            </li>
+            <li>
+              <svg aria-hidden="true"><use href="#i-github"/></svg>
+              <div><span>GitHub</span><a href="https://github.com/JoshuaBFranco" target="_blank" rel="noopener">github.com/JoshuaBFranco</a></div>
+            </li>
+            <li>
+              <svg aria-hidden="true"><use href="#i-pin"/></svg>
+              <div><span>Location</span><b>Lubbock, Texas. Open to relocation.</b></div>
+            </li>
+          </ul>
+        </div>
+
+        <form class="form" name="contact" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="contact">
+          <p class="hp" aria-hidden="true"><label>Leave this empty: <input type="text" name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+          <div class="field">
+            <label for="f-name">Name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="f-email">Email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field field-wide">
+            <label for="f-subject">Subject</label>
+            <input id="f-subject" name="subject" type="text">
+          </div>
+          <div class="field field-wide">
+            <label for="f-message">Message</label>
+            <textarea id="f-message" name="message" rows="6" required></textarea>
+          </div>
+          <div class="form-foot">
+            <p class="form-note">I'll reply by email.</p>
+            <button class="btn btn-primary" type="submit">Send message</button>
+          </div>
+        </form>
+      </div>
+    </section>
 
   </main>
 
-  <footer id="footer" class="footer">
-
-    <div class="container footer-top">
-      <div class="row gy-4">
-        <div class="col-lg-5 col-md-12 footer-about">
-          <a href="index.html" class="logo d-flex align-items-center">
-            <span class="sitename">Joshua Franco</span>
-          </a>
-          <p>Information Technology major and Human Resource Development minor at Texas Tech University, graduating December 2026. Focused on IT project management, process automation, and building technology that works for the people using it.</p>
-          <div class="social-links d-flex mt-4">
-            <a href="https://www.linkedin.com/in/joshua-franco4" aria-label="LinkedIn profile"><i class="bi bi-linkedin"></i></a>
-            <a href="#contact" aria-label="Contact me"><i class="bi bi-envelope"></i></a>
-          </div>
-        </div>
-
-        <div class="col-lg-2 col-6 footer-links">
-          <h4>Quick Links</h4>
-          <ul>
-            <li><a href="#hero">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#resume">Resume</a></li>
-            <li><a href="#portfolio">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </div>
-
-        <div class="col-lg-2 col-6 footer-links">
-          <h4>What I Do</h4>
-          <ul>
-            <li><a href="#services">IT Project Management</a></li>
-            <li><a href="#services">Process Automation</a></li>
-            <li><a href="#services">Business Analysis</a></li>
-            <li><a href="#services">Web Development</a></li>
-            <li><a href="#services">Data &amp; Reporting</a></li>
-          </ul>
-        </div>
-
-        <div class="col-lg-3 col-md-12 footer-contact text-center text-md-start">
-          <h4>Contact</h4>
-          <p>Texas Tech University</p>
-          <p>Lubbock, TX 79409</p>
-          <p>United States</p>
-          <p class="mt-4"><strong>Email:</strong> <span>j_franco05@outlook.com</span></p>
-          <p><strong>Status:</strong> <span>Open to full-time roles</span></p>
-        </div>
-
-      </div>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>&copy; <span id="year">2026</span> Joshua Franco. Built with HTML, CSS, and JavaScript. Hosted on Netlify.</p>
+      <p class="footer-links">
+        <a href="https://www.linkedin.com/in/joshua-franco4" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/JoshuaBFranco" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:j_franco05@outlook.com">Email</a>
+        <a href="#top">Back to top</a>
+      </p>
     </div>
-
-    <div class="container copyright text-center mt-4">
-      <p>© <span>Copyright</span> <strong class="px-1 sitename">Joshua Franco</strong> <span>All Rights Reserved</span></p>
-      <div class="credits">
-        <!-- All the links in the footer should remain intact. -->
-        <!-- You can delete the links only if you've purchased the pro version. -->
-        <!-- Licensing information: https://bootstrapmade.com/license/ -->
-        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
-        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> | <a href="https://bootstrapmade.com/tools/">DevTools</a>
-      </div>
-    </div>
-
   </footer>
 
-  <!-- Scroll Top -->
+  <!-- ============ CASE STUDIES ============ -->
 
-  <!-- Project Detail Modals -->
-  <div class="modal fade project-modal" id="pm-secret" tabindex="-1" aria-labelledby="pm-secret-label" aria-hidden="true">
-    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
-      <div class="modal-content">
-        <div class="modal-header">
-          <div>
-            <span class="project-category">Personal Project · 2025&ndash;2026</span>
-            <h3 class="modal-title" id="pm-secret-label">Secret Menu</h3>
-          </div>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-        </div>
-        <div class="modal-body">
-          <img src="assets/img/portfolio/portfolio-1.webp" class="img-fluid modal-thumb" alt="Secret Menu project thumbnail">
-          <p class="modal-role"><strong>My role:</strong> Solo developer</p>
-          <p class="modal-overview">A custom publishing platform built from scratch for my girlfriend who enjoys writing and wanted somewhere to post poetry, stories, and papers without the templated design and account overhead of an off-the-shelf blogging service.</p>
-          <h4>What I built</h4>
-          <ul class="modal-points">
-              <li>Five-page site backed by a hosted Postgres database, with posts fetched client-side through Supabase's REST API.</li>
-              <li>Publishing is limited to one account with no public sign-up route &mdash; access comes only from an invite issued in Supabase.</li>
-              <li>Row-level security enforces that restriction at the database layer, so reads stay public while writes require record ownership. The rule holds even if someone bypasses the front end entirely.</li>
-              <li>Wrote a custom invite-acceptance page after finding Supabase's default flow authenticates users but never lets them set a password.</li>
-              <li>Automated deploys from GitHub on every push; the whole stack runs on free tiers.</li>
-          </ul>
-          <h4>Built with</h4>
-          <div class="project-tags modal-tags">
-            <span class="tag">HTML / CSS / JavaScript</span>
-            <span class="tag">Supabase (PostgreSQL + Auth)</span>
-            <span class="tag">Netlify</span>
-            <span class="tag">GitHub</span>
-          </div>
-          <h4>Outcome</h4>
-          <p class="modal-outcome">A live platform the writer publishes on today, at zero hosting cost and with no account required for readers.</p>
-        </div>
-        <div class="modal-footer">
-          <a href="https://secretmenu.exposed/" class="btn-primary" target="_blank" rel="noopener">
-            <i class="bi bi-box-arrow-up-right"></i> Visit the live site
-          </a>
-          <button type="button" class="btn-secondary" data-bs-dismiss="modal">Close</button>
-        </div>
+  <dialog class="case" id="applykit" aria-labelledby="applykit-title">
+    <div class="case-bar">
+      <p class="case-context">Personal project, October to November 2026</p>
+      <a class="icon-btn case-close" href="#work" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></a>
+    </div>
+    <div class="case-body">
+      <h2 class="case-title" id="applykit-title">ApplyKit</h2>
+      <p class="case-role"><strong>My role:</strong> Solo developer. I designed and built it, tested it, and took it through Chrome Web Store review.</p>
+      <figure class="case-figure">
+        <img src="/assets/img/work/applykit.webp" width="1600" height="1000" loading="lazy" alt="Illustration of ApplyKit filling out a job application: filled fields outlined in green, one question outlined in amber, and the ApplyKit panel beside the form.">
+        <figcaption>Illustration of autofill. The Chrome Web Store listing shows the real interface.</figcaption>
+      </figure>
+
+      <h3>Why I built it</h3>
+      <p>During my own job search I kept typing the same résumé into new forms and tracking applications in a spreadsheet. I built ApplyKit to cut that work for me and for other students.</p>
+
+      <h3>What it does</h3>
+      <ul>
+        <li><strong>Reads your résumé.</strong> Upload a PDF or Word file and ApplyKit turns it into a profile you can check and edit.</li>
+        <li><strong>Finds jobs that fit.</strong> It searches LinkedIn, Indeed, and Handshake within the distance you set, across more than one city, and ranks each opening against your background and major. You can filter for entry-level roles and still see stretch roles.</li>
+        <li><strong>Checks the match.</strong> For any posting you open, it lists the skills you have, the skills you're missing, and requirements like years of experience, a degree, or visa sponsorship.</li>
+        <li><strong>Tailors your résumé.</strong> It moves the experience and skills a posting asks for to the top, keeps the résumé to one page, and exports a PDF or Word file. It works from what's already on your résumé and adds nothing new.</li>
+        <li><strong>Fills out applications.</strong> It completes contact details, work history, education, common questions, and the résumé upload on Greenhouse, Lever, Workday, and most company career sites. Green outlines mark filled fields, and amber outlines mark questions that need you. You review the form and click Submit yourself.</li>
+        <li><strong>Drafts answers.</strong> It writes first drafts for questions like "Why are you a good fit?" from your résumé and the job description.</li>
+        <li><strong>Tracks your search.</strong> It logs an application when the confirmation page appears, charts where each application stands, reminds you to follow up, and keeps interview dates. A queue holds jobs you plan to apply to, and alerts flag new matches.</li>
+        <li><strong>Reads replies, if you allow it.</strong> A read-only Outlook or Gmail connection spots employer replies and updates the tracker.</li>
+        <li><strong>Keeps your data in your browser.</strong> ApplyKit has no account and no server.</li>
+      </ul>
+
+      <h3>How I built it</h3>
+      <ul>
+        <li>Plain JavaScript, HTML, and CSS on Chrome's Manifest V3, with pdf.js to read PDFs and browser storage for all user data.</li>
+        <li>OAuth sign-in with read-only mail permissions for the inbox feature.</li>
+        <li>Automated tests that drive the extension in a real browser against mock application pages and 52 sample résumés.</li>
+        <li>Google rejected one store submission for keyword spam in the listing. I rewrote the listing and resubmitted, and it passed review.</li>
+      </ul>
+
+      <h3>Result</h3>
+      <p>ApplyKit is live on the Chrome Web Store. I released version 1.13.1 on November 30, 2026.</p>
+
+      <h3>Built with</h3>
+      <ul class="tags">
+        <li>Chrome extensions (MV3)</li>
+        <li>JavaScript</li>
+        <li>pdf.js</li>
+        <li>OAuth 2.0</li>
+        <li>Playwright tests</li>
+        <li>Netlify</li>
+      </ul>
+
+      <div class="case-actions">
+        <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/neoajjlokjojjijbdkhccdknjapgbebl" target="_blank" rel="noopener">View in Chrome Web Store<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg><span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a class="btn btn-ghost" href="https://applykit-extension.netlify.app/privacy/" target="_blank" rel="noopener">Privacy policy<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg><span class="visually-hidden"> (opens in a new tab)</span></a>
       </div>
     </div>
-  </div>
+  </dialog>
 
-  <div class="modal fade project-modal" id="pm-release" tabindex="-1" aria-labelledby="pm-release-label" aria-hidden="true">
-    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
-      <div class="modal-content">
-        <div class="modal-header">
-          <div>
-            <span class="project-category">Gainwell Technologies · Summer 2026</span>
-            <h3 class="modal-title" id="pm-release-label">Release Intelligence Platform</h3>
-          </div>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-        </div>
-        <div class="modal-body">
-          <img src="assets/img/portfolio/portfolio-2.webp" class="img-fluid modal-thumb" alt="Release Intelligence Platform project thumbnail">
-          <p class="modal-role"><strong>My role:</strong> Project lead</p>
-          <p class="modal-overview">An AI-assisted platform giving a healthcare IT project management office clearer visibility into release status and risk across concurrent workstreams.</p>
-          <h4>What I built</h4>
-          <ul class="modal-points">
-              <li>Directed a team of software developers and business analysts through requirements, build, and delivery.</li>
-              <li>Ran stakeholder meetings and served as the primary line of communication between the team and leadership.</li>
-              <li>The hardest part was scope &mdash; defining what the tool actually needed to surface before any code was written.</li>
-              <li>Translated what leadership said they wanted into requirements the developers could build against.</li>
-          </ul>
-          <h4>Built with</h4>
-          <div class="project-tags modal-tags">
-            <span class="tag">Project leadership</span>
-            <span class="tag">Requirements gathering</span>
-            <span class="tag">Stakeholder management</span>
-            <span class="tag">AI tooling</span>
-          </div>
-          <h4>Outcome</h4>
-          <p class="modal-outcome">Delivered during a summer internship, giving the PMO a single place to see where releases stood.</p>
-        </div>
-        <div class="modal-footer">
-          <button type="button" class="btn-secondary" data-bs-dismiss="modal">Close</button>
-        </div>
-      </div>
+  <dialog class="case" id="release-intelligence" aria-labelledby="release-title">
+    <div class="case-bar">
+      <p class="case-context">Gainwell Technologies, May to August 2026</p>
+      <a class="icon-btn case-close" href="#work" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></a>
     </div>
-  </div>
+    <div class="case-body">
+      <h2 class="case-title" id="release-title">Release intelligence platform</h2>
+      <p class="case-role"><strong>My role:</strong> Project lead for a team of software developers and business analysts, as an IT Project Management Intern.</p>
+      <figure class="case-figure">
+        <img src="/assets/img/work/release-intelligence.webp" width="1600" height="1000" loading="lazy" alt="Diagram: GitHub commits and Azure DevOps work items feed an AI draft summary, an engineer reviews it, and the release notes link back to the source commits.">
+        <figcaption>Workflow diagram. The tool is internal to Gainwell, so I don't show screenshots.</figcaption>
+      </figure>
 
-  <div class="modal fade project-modal" id="pm-workflow" tabindex="-1" aria-labelledby="pm-workflow-label" aria-hidden="true">
-    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
-      <div class="modal-content">
-        <div class="modal-header">
-          <div>
-            <span class="project-category">Gainwell Technologies · Summer 2026</span>
-            <h3 class="modal-title" id="pm-workflow-label">PMO Workflow Automation</h3>
-          </div>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-        </div>
-        <div class="modal-body">
-          <img src="assets/img/portfolio/portfolio-3.webp" class="img-fluid modal-thumb" alt="PMO Workflow Automation project thumbnail">
-          <p class="modal-role"><strong>My role:</strong> Builder</p>
-          <p class="modal-overview">A SharePoint intake system with Power Automate flows, replacing the manual resource-request tracking the project management office had been running on email and spreadsheets.</p>
-          <h4>What I built</h4>
-          <ul class="modal-points">
-              <li>Designed the intake form and the approval path behind it.</li>
-              <li>Requests route automatically to the right approver instead of being forwarded by hand.</li>
-              <li>Every request logs itself, so status is visible without anyone updating a tracker.</li>
-              <li>Stalled requests escalate on their own rather than sitting in an inbox.</li>
-          </ul>
-          <h4>Built with</h4>
-          <div class="project-tags modal-tags">
-            <span class="tag">Power Automate</span>
-            <span class="tag">SharePoint</span>
-            <span class="tag">Process design</span>
-          </div>
-          <h4>Outcome</h4>
-          <p class="modal-outcome">Deployed and adopted by the PMO during my internship.</p>
-        </div>
-        <div class="modal-footer">
-          <button type="button" class="btn-secondary" data-bs-dismiss="modal">Close</button>
-        </div>
-      </div>
+      <h3>The problem</h3>
+      <p>Engineers on a healthcare IT team wrote release summaries by hand. They matched GitHub commits to Azure DevOps work items, then wrote up what changed in each release.</p>
+
+      <h3>What I did</h3>
+      <ul>
+        <li>Gathered requirements from engineers and leadership and defined the MVP scope before anyone wrote code. Scope was the hardest part of the project.</li>
+        <li>Directed the developers and business analysts from requirements through build and delivery.</li>
+        <li>Ran stakeholder meetings and served as the team's main contact with leadership.</li>
+        <li>Planned for the AI being wrong. Each generated summary links back to its source commits, so an engineer can check it instead of trusting it.</li>
+      </ul>
+
+      <h3>Result</h3>
+      <p>We cut manual release-tracking effort by an estimated 80%.</p>
+
+      <h3>Skills and tools</h3>
+      <ul class="tags">
+        <li>Project leadership</li>
+        <li>Requirements and MVP scope</li>
+        <li>Stakeholder management</li>
+        <li>GitHub</li>
+        <li>Azure DevOps</li>
+        <li>AI-assisted documentation</li>
+      </ul>
     </div>
-  </div>
+  </dialog>
 
-  <div class="modal fade project-modal" id="pm-tracker" tabindex="-1" aria-labelledby="pm-tracker-label" aria-hidden="true">
-    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
-      <div class="modal-content">
-        <div class="modal-header">
-          <div>
-            <span class="project-category">Personal Project · 2026</span>
-            <h3 class="modal-title" id="pm-tracker-label">Assignment Tracker</h3>
-          </div>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-        </div>
-        <div class="modal-body">
-          <img src="assets/img/portfolio/portfolio-5.webp" class="img-fluid modal-thumb" alt="Assignment Tracker project thumbnail">
-          <p class="modal-role"><strong>My role:</strong> Solo developer</p>
-          <p class="modal-overview">A React dashboard I built for myself while taking three online courses at once, when juggling separate syllabi and due dates stopped being manageable in a notes app.</p>
-          <h4>What I built</h4>
-          <ul class="modal-points">
-              <li>Consolidates deadlines from multiple courses into one view.</li>
-              <li>Filter by course or by status to see what's actually due next.</li>
-              <li>Progress tracking across the term rather than a flat to-do list.</li>
-          </ul>
-          <h4>Built with</h4>
-          <div class="project-tags modal-tags">
-            <span class="tag">React</span>
-            <span class="tag">JavaScript</span>
-          </div>
-          <h4>Outcome</h4>
-          <p class="modal-outcome">Built for my own use and still what I plan my week around.</p>
-        </div>
-        <div class="modal-footer">
-          <button type="button" class="btn-secondary" data-bs-dismiss="modal">Close</button>
-        </div>
-      </div>
+  <dialog class="case" id="cyber-readiness" aria-labelledby="cyber-title">
+    <div class="case-bar">
+      <p class="case-context">ISQS 4350 Information Systems Project Management, fall 2026</p>
+      <a class="icon-btn case-close" href="#work" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></a>
     </div>
-  </div>
+    <div class="case-body">
+      <h2 class="case-title" id="cyber-title">Cybersecurity readiness dashboard: project plan</h2>
+      <p class="case-role"><strong>My role:</strong> One of three members of Team 7. I built our work breakdown structure, network diagram, and risk plan, and wrote my own sponsor memos.</p>
+      <figure class="case-figure">
+        <img src="/assets/img/work/cyber-readiness.webp" width="1600" height="1000" loading="lazy" alt="Phase diagram of the hybrid plan: requirements and design in sequence, then repeated build and test cycles, three pilot assessments, and a handoff.">
+        <figcaption>The hybrid plan I recommended to the project sponsors.</figcaption>
+      </figure>
 
-  <div class="modal fade project-modal" id="pm-scanner" tabindex="-1" aria-labelledby="pm-scanner-label" aria-hidden="true">
-    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
-      <div class="modal-content">
-        <div class="modal-header">
-          <div>
-            <span class="project-category">Personal Project · 2026</span>
-            <h3 class="modal-title" id="pm-scanner-label">Biotech Stock Scanner</h3>
-          </div>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-        </div>
-        <div class="modal-body">
-          <img src="assets/img/portfolio/portfolio-4.webp" class="img-fluid modal-thumb" alt="Biotech Stock Scanner project thumbnail">
-          <p class="modal-role"><strong>My role:</strong> Solo developer</p>
-          <p class="modal-overview">A Python tool that watches biotech equities for unusual movement and pairs it with the news that might explain it.</p>
-          <h4>What I built</h4>
-          <ul class="modal-points">
-              <li>Pulls market data from Yahoo Finance and headlines from News API.</li>
-              <li>Flags unusual price movement rather than requiring manual chart-watching.</li>
-              <li>Built mainly to get comfortable working with REST APIs and handling messy real-world data.</li>
-          </ul>
-          <h4>Built with</h4>
-          <div class="project-tags modal-tags">
-            <span class="tag">Python</span>
-            <span class="tag">REST APIs</span>
-            <span class="tag">Yahoo Finance</span>
-            <span class="tag">News API</span>
-          </div>
-          <h4>Outcome</h4>
-          <p class="modal-outcome">A personal project that pushed my Python and API skills further than coursework had.</p>
-        </div>
-        <div class="modal-footer">
-          <button type="button" class="btn-secondary" data-bs-dismiss="modal">Close</button>
-        </div>
+      <h3>The project</h3>
+      <p>The client wanted a prototype that tells a small business owner how ready the company is for cyber threats. Owners answer plain-language questions in eight security categories. The tool returns an overall score, eight category scores, a ranked list of fixes, and an executive report. The plan ends with three pilot assessments and a handoff.</p>
+
+      <div class="numbers">
+        <div><b>10 weeks</b><span>Approved schedule</span></div>
+        <div><b>56</b><span>Activities in the WBS</span></div>
+        <div><b>411 hours</b><span>Estimated effort</span></div>
+        <div><b>45 days</b><span>Critical path, working days</span></div>
       </div>
+
+      <h3>What I did</h3>
+      <ul>
+        <li>Broke the work into 56 activities and estimated about 411 hours of effort.</li>
+        <li>Built the network diagram. The critical path runs 45 working days, and 42 of the 56 activities carry zero slack.</li>
+        <li>Wrote the risk plan: six risks, a severity matrix, and recommendations for the sponsors.</li>
+        <li>Recommended a hybrid delivery approach: waterfall through requirements and design, then short cycles through build, testing, and the pilots.</li>
+        <li>Wrote a monitoring plan built on a weekly status report with a path to green, a burn-down chart, schedule variance, and a review of each change request.</li>
+      </ul>
+
+      <h3>Skills and tools</h3>
+      <ul class="tags">
+        <li>Team charter</li>
+        <li>Work breakdown structure</li>
+        <li>Network diagram and critical path</li>
+        <li>Risk register</li>
+        <li>Hybrid delivery</li>
+        <li>Status reporting</li>
+      </ul>
     </div>
-  </div>
+  </dialog>
 
-  <div class="modal fade project-modal" id="pm-site" tabindex="-1" aria-labelledby="pm-site-label" aria-hidden="true">
-    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
-      <div class="modal-content">
-        <div class="modal-header">
-          <div>
-            <span class="project-category">ISQS 4351 Coursework · 2026</span>
-            <h3 class="modal-title" id="pm-site-label">This Portfolio Site</h3>
-          </div>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-        </div>
-        <div class="modal-body">
-          <img src="assets/img/portfolio/portfolio-6.webp" class="img-fluid modal-thumb" alt="This Portfolio Site project thumbnail">
-          <p class="modal-role"><strong>My role:</strong> Solo developer</p>
-          <p class="modal-overview">The site you're on. Built for my Web Development course by adapting a Bootstrap 5 template into a single-page portfolio.</p>
-          <h4>What I built</h4>
-          <ul class="modal-points">
-              <li>Single-page layout with anchor navigation and smooth scrolling.</li>
-              <li>Responsive across desktop, tablet, and mobile breakpoints.</li>
-              <li>Accessible markup: descriptive alt text on every image, labelled form inputs, ARIA labels on icon links.</li>
-              <li>Search-engine-friendly metadata with a descriptive title, description, and keywords.</li>
-              <li>Includes a contact form wired for server-side processing in a later assignment.</li>
-          </ul>
-          <h4>Built with</h4>
-          <div class="project-tags modal-tags">
-            <span class="tag">Bootstrap 5</span>
-            <span class="tag">HTML5</span>
-            <span class="tag">CSS3</span>
-            <span class="tag">JavaScript</span>
-          </div>
-          <h4>Outcome</h4>
-          <p class="modal-outcome">Validates with no HTML errors and renders correctly from 390px to 1440px wide.</p>
-        </div>
-        <div class="modal-footer">
-          <button type="button" class="btn-secondary" data-bs-dismiss="modal">Close</button>
-        </div>
-      </div>
+  <dialog class="case" id="bi-fraud" aria-labelledby="bi-title">
+    <div class="case-bar">
+      <p class="case-context">ISQS 3358 Business Intelligence, fall 2026</p>
+      <a class="icon-btn case-close" href="#work" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></a>
     </div>
-  </div>
+    <div class="case-body">
+      <h2 class="case-title" id="bi-title">Bots and online fraud</h2>
+      <p class="case-role"><strong>My role:</strong> On a team of five, I built the data pipeline and the interactive dashboard.</p>
+      <figure class="case-figure">
+        <img src="/assets/img/work/bi-fraud.webp" width="1600" height="1000" loading="lazy" alt="Chart of three correlations: bad-bot share and fraud reports, 0.79; yearly change in bots and in fraud, minus 0.20; yearly change in online sales and in fraud, 0.94.">
+        <figcaption>Our three key correlations (Pearson r).</figcaption>
+      </figure>
 
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+      <h3>The question</h3>
+      <p>Is online shopping fraud growing because of bots? We set out to answer it with public data.</p>
 
-  <!-- Preloader -->
-  <div id="preloader"></div>
+      <h3>What I built</h3>
+      <ul>
+        <li>A Python ETL pipeline that merges six public sources: FTC Consumer Sentinel, FBI IC3, CFPB complaints, U.S. Census e-commerce sales, Imperva/Thales bad-bot reports, and Ramp.</li>
+        <li>Quarterly, monthly, and state-by-year tables, with a cleaning log of the 58 inconsistencies in the source data and how I handled each one.</li>
+        <li>An HTML and JavaScript dashboard with a correlation matrix, month-by-month and holiday views, a state map, and a Present mode for our class presentation.</li>
+      </ul>
 
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+      <h3>What we found</h3>
+      <ul>
+        <li>Bad-bot share and fraud reports rose together over 13 years (r = 0.79).</li>
+        <li>Their year-to-year changes didn't line up (r = −0.20, weak).</li>
+        <li>Fraud growth tracked online sales growth (r = 0.94, or 0.59 without 2020).</li>
+      </ul>
+      <p>Our conclusion: fraud follows online shopping more than it follows bots.</p>
 
-  <!-- Main JS File -->
-  <script src="assets/js/main.js"></script>
+      <h3>Skills and tools</h3>
+      <ul class="tags">
+        <li>Python ETL</li>
+        <li>Data cleaning</li>
+        <li>Correlation analysis</li>
+        <li>Dashboard design</li>
+        <li>HTML and JavaScript</li>
+        <li>Public data sources</li>
+      </ul>
+    </div>
+  </dialog>
 
+  <dialog class="case" id="pmo-intake" aria-labelledby="pmo-title">
+    <div class="case-bar">
+      <p class="case-context">Gainwell Technologies, May to August 2026</p>
+      <a class="icon-btn case-close" href="#work" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></a>
+    </div>
+    <div class="case-body">
+      <h2 class="case-title" id="pmo-title">PMO intake automation</h2>
+      <p class="case-role"><strong>My role:</strong> Designer and builder.</p>
+      <figure class="case-figure">
+        <img src="/assets/img/work/pmo-intake.webp" width="1600" height="1000" loading="lazy" alt="Diagram: a SharePoint request form goes to a Power Automate approval, creates a Microsoft List record, and notifies the requester. Stalled approvals escalate.">
+        <figcaption>Workflow diagram of the intake process.</figcaption>
+      </figure>
+
+      <h3>The problem</h3>
+      <p>The project management office tracked resource requests through email chains and spreadsheets. People forwarded requests by hand, and checking a request's status meant asking someone.</p>
+
+      <h3>What I built</h3>
+      <ul>
+        <li>One SharePoint intake form, with a Microsoft List behind it that records each request.</li>
+        <li>Power Automate flows that route each request to the right approver and log its status.</li>
+        <li>Escalations for requests that stall, so they don't sit in an inbox.</li>
+        <li>User guides and training materials for the PMO.</li>
+      </ul>
+
+      <h3>Result</h3>
+      <p>I deployed it during my internship, and the PMO adopted it.</p>
+
+      <h3>Skills and tools</h3>
+      <ul class="tags">
+        <li>SharePoint</li>
+        <li>Microsoft Lists</li>
+        <li>Power Automate</li>
+        <li>Process design</li>
+        <li>Training materials</li>
+      </ul>
+    </div>
+  </dialog>
+
+  <dialog class="case" id="web-labs" aria-labelledby="web-title">
+    <div class="case-bar">
+      <p class="case-context">ISQS 4351 Web Design and Implementation, fall 2026</p>
+      <a class="icon-btn case-close" href="#work" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></a>
+    </div>
+    <div class="case-body">
+      <h2 class="case-title" id="web-title">Web development labs</h2>
+      <p class="case-role"><strong>My role:</strong> Developer. I built the labs on a local XAMPP server and deployed them to the class server.</p>
+      <figure class="case-figure">
+        <img src="/assets/img/work/web-labs.webp" width="1600" height="1000" loading="lazy" alt="Summary card of the labs: a CRUD app with login, a World Bank GDP chart, and a security test where SQL injection was blocked and a stored XSS bug was found and fixed.">
+        <figcaption>Highlights from the course labs.</figcaption>
+      </figure>
+
+      <h3>What I built</h3>
+      <ul>
+        <li>The first version of this portfolio, in Bootstrap 5 and SASS, with SEO metadata and accessible markup.</li>
+        <li>A Python and MySQL app with create, read, update, and delete pages, plus a login that keeps a cookie session. While adding a comment field, I found that Python's cookie library reserves the word "comment", so I renamed the field.</li>
+        <li>A chart page that pulls U.S. and China GDP from the World Bank API and plots both lines with Chart.js.</li>
+        <li>Smaller JavaScript builds: a calculator with input validation, a number-guessing game, and a search page that sends one query to four search engines.</li>
+      </ul>
+
+      <h3>Security test</h3>
+      <p>Our instructor built a shared class app for students to attack. My SQL injection attempts failed because the app uses parameterized queries. A stored cross-site scripting attack worked because one page printed database values without escaping them. I wrote up the fix (escape the output and add a Content-Security-Policy header) and cleaned my test script out of the shared database.</p>
+
+      <h3>Debugging</h3>
+      <p>After one upload, the class server started returning 502 errors. I traced the problem to local database settings I had copied over the server's files, and restored the server's versions.</p>
+
+      <h3>Skills and tools</h3>
+      <ul class="tags">
+        <li>HTML and CSS</li>
+        <li>Bootstrap 5 and SASS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>MySQL</li>
+        <li>Chart.js</li>
+        <li>REST APIs</li>
+        <li>XAMPP</li>
+      </ul>
+    </div>
+  </dialog>
+
+  <dialog class="case" id="costa-rica" aria-labelledby="costa-title">
+    <div class="case-bar">
+      <p class="case-context">MKT 3350 Marketing for a Global Marketplace, fall 2026</p>
+      <a class="icon-btn case-close" href="#work" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></a>
+    </div>
+    <div class="case-body">
+      <h2 class="case-title" id="costa-title">TTU Costa Rica Summer Field School</h2>
+      <p class="case-role"><strong>My role:</strong> On a team of four, I wrote the program design and the marketing campaign.</p>
+      <figure class="case-figure">
+        <img src="/assets/img/work/costa-rica.webp" width="1600" height="1000" loading="lazy" alt="Title card for the TTU Costa Rica Summer Field School proposal, with a phone outline showing the @ttucostarica profile concept.">
+        <figcaption>Program and campaign concept.</figcaption>
+      </figure>
+
+      <h3>The project</h3>
+      <p>A proposed summer study abroad program at Texas Tech's Costa Rica campus, plus the campaign to fill it.</p>
+
+      <h3>What I did</h3>
+      <ul>
+        <li>Designed an eight-course program around real TTU courses and faculty, with an itinerary, pricing, scholarships, and safety planning.</li>
+        <li>Researched competing programs, including CIEE Monteverde, Texas A&amp;M's Soltis Center, and the School for Field Studies.</li>
+        <li>Built the campaign: an Instagram profile for @ttucostarica with posts and Stories, and a Facebook plan aimed at parents.</li>
+      </ul>
+
+      <h3>Skills and tools</h3>
+      <ul class="tags">
+        <li>Market research</li>
+        <li>Program planning</li>
+        <li>Social media campaign</li>
+        <li>Figma</li>
+      </ul>
+    </div>
+  </dialog>
+
+  <dialog class="case" id="tracker" aria-labelledby="tracker-title">
+    <div class="case-bar">
+      <p class="case-context">Personal project, summer 2026</p>
+      <a class="icon-btn case-close" href="#work" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></a>
+    </div>
+    <div class="case-body">
+      <h2 class="case-title" id="tracker-title">Assignment Tracker</h2>
+      <p class="case-role"><strong>My role:</strong> Solo developer.</p>
+      <figure class="case-figure">
+        <img src="/assets/img/work/tracker.webp" width="1600" height="1000" loading="lazy" alt="Illustration of a three-column board labeled BECO 3310, SCM 3353, and HRDV 4301.">
+        <figcaption>Illustration of the board layout.</figcaption>
+      </figure>
+
+      <p>I took three online courses at once in summer 2026: BECO 3310, SCM 3353, and HRDV 4301. Separate syllabi and due dates stopped fitting in a notes app, so I built a React dashboard to hold them.</p>
+      <ul>
+        <li>Pulls the deadlines from all three courses into one view.</li>
+        <li>Filters by course or by status.</li>
+        <li>Tracks progress across the term instead of a flat to-do list.</li>
+      </ul>
+
+      <h3>Built with</h3>
+      <ul class="tags">
+        <li>React</li>
+        <li>JavaScript</li>
+      </ul>
+    </div>
+  </dialog>
+
+  <script src="/assets/js/site.js?v=20261201" defer></script>
 </body>
-
 </html>
