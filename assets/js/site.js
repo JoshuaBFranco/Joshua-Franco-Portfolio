@@ -138,36 +138,50 @@
     if (openCase(id, trigger)) e.preventDefault();
   });
 
-  // open a case study from a shared link such as /#applykit
+  // open a case study or a course from a shared link such as /#applykit or /#course-isqs-4350
   function openFromHash() {
     var id = decodeURIComponent(location.hash.slice(1));
     if (!id) return;
     var el = document.getElementById(id);
-    if (el && el.tagName === "DIALOG") openCase(id, null);
+    if (!el) return;
+    if (el.tagName === "DIALOG") openCase(id, null);
+    else if (el.tagName === "DETAILS") el.open = true;
   }
   openFromHash();
   window.addEventListener("hashchange", openFromHash);
 
-  /* ---------- project register filters ---------- */
-  var filters = $$(".filter");
-  var rows = $$(".register > li");
-  var countEl = $("#register-count");
-  var emptyEl = $("#register-empty");
+  /* ---------- courses: open or close every class at once ---------- */
+  var courses = $$("details.course");
+  var courseToggle = $("#courses-toggle");
 
-  function applyFilter(key) {
-    var shown = 0;
-    rows.forEach(function (li) {
-      var tags = (li.getAttribute("data-tags") || "").split(" ");
-      var match = key === "all" || tags.indexOf(key) !== -1;
-      li.hidden = !match;
-      if (match) shown += 1;
-    });
-    filters.forEach(function (f) { f.setAttribute("aria-pressed", f.getAttribute("data-filter") === key ? "true" : "false"); });
-    if (countEl) countEl.textContent = "Showing " + shown + (shown === 1 ? " project" : " projects");
-    if (emptyEl) emptyEl.hidden = shown !== 0;
+  function allCoursesOpen() {
+    return courses.length > 0 && courses.every(function (d) { return d.open; });
   }
-  filters.forEach(function (f) {
-    f.addEventListener("click", function () { applyFilter(f.getAttribute("data-filter")); });
+  function syncCourseToggle() {
+    if (!courseToggle) return;
+    var open = allCoursesOpen();
+    courseToggle.textContent = open ? "Close all courses" : "Open all courses";
+    courseToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+  if (courseToggle && courses.length) {
+    courseToggle.addEventListener("click", function () {
+      var open = !allCoursesOpen();
+      courses.forEach(function (d) { d.open = open; });
+      syncCourseToggle();
+    });
+    courses.forEach(function (d) { d.addEventListener("toggle", syncCourseToggle); });
+    syncCourseToggle();
+  }
+
+  // a printout shows every course, then the page goes back to how it was
+  var openedForPrint = [];
+  window.addEventListener("beforeprint", function () {
+    openedForPrint = courses.filter(function (d) { return !d.open; });
+    openedForPrint.forEach(function (d) { d.open = true; });
+  });
+  window.addEventListener("afterprint", function () {
+    openedForPrint.forEach(function (d) { d.open = false; });
+    openedForPrint = [];
   });
 
   /* ---------- copy email ---------- */
